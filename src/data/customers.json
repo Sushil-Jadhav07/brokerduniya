@@ -1,0 +1,122 @@
+[
+ {
+  "id": "c1",
+  "name": "Aarav Mehta",
+  "city": "Mumbai",
+  "status": "Active",
+  "joinedDaysAgo": 4,
+  "intent": "Renting"
+ },
+ {
+  "id": "c2",
+  "name": "Priya Raghavan",
+  "city": "Bengaluru",
+  "status": "Active",
+  "joinedDaysAgo": 17,
+  "intent": "Renting"
+ },
+ {
+  "id": "c3",
+  "name": "Vikram Chauhan",
+  "city": "Delhi",
+  "status": "Active",
+  "joinedDaysAgo": 30,
+  "intent": "Buying"
+ },
+ {
+  "id": "c4",
+  "name": "Sneha Patil",
+  "city": "Pune",
+  "status": "Active",
+  "joinedDaysAgo": 43,
+  "intent": "Selling"
+ },
+ {
+  "id": "c5",
+  "name": "Imran Sheikh",
+  "city": "Mumbai",
+  "status": "Active",
+  "joinedDaysAgo": 56,
+  "intent": "Renting"
+ },
+ {
+  "id": "c6",
+  "name": "Kavya Hegde",
+  "city": "Bengaluru",
+  "status": "Active",
+  "joinedDaysAgo": 69,
+  "intent": "Renting"
+ },
+ {
+  "id": "c7",
+  "name": "Rahul Bhatia",
+  "city": "Delhi",
+  "status": "Active",
+  "joinedDaysAgo": 82,
+  "intent": "Renting"
+ },
+ {
+  "id": "c8",
+  "name": "Aditi Kale",
+  "city": "Pune",
+  "status": "Active",
+  "joinedDaysAgo": 95,
+  "intent": "Buying"
+ },
+ {
+  "id": "c9",
+  "name": "Joseph Dsouza",
+  "city": "Mumbai",
+  "status": "Active",
+  "joinedDaysAgo": 108,
+  "intent": "Buying"
+ },
+ {
+  "id": "c10",
+  "name": "Pooja Malhotra",
+  "city": "Delhi",
+  "status": "Active",
+  "joinedDaysAgo": 121,
+  "intent": "Buying"
+ },
+ {
+  "id": "c11",
+  "name": "Siddharth Iyer",
+  "city": "Bengaluru",
+  "status": "Active",
+  "joinedDaysAgo": 134,
+  "intent": "Buying"
+ },
+ {
+  "id": "c12",
+  "name": "Neha Agarwal",
+  "city": "Navi Mumbai",
+  "status": "Active",
+  "joinedDaysAgo": 147,
+  "intent": "Selling"
+ },
+ {
+  "id": "c13",
+  "name": "Manav Gill",
+  "city": "Delhi",
+  "status": "Suspended",
+  "joinedDaysAgo": 160,
+  "intent": "Selling"
+ },
+ {
+  "id": "c14",
+  "name": "Lakshmi Menon",
+  "city": "Thane",
+  "status": "Active",
+  "joinedDaysAgo": 173,
+  "intent": "Buying"
+ },
+ {
+  "id": "c15",
+  "name": "Tanvi Shah",
+  "city": "Mumbai",
+  "status": "Active",
+  "joinedDaysAgo": 186,
+  "intent": "Buying"
+ }
+]

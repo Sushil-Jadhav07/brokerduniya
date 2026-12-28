@@ -1,0 +1,32 @@
+{
+ "heroTitle": "Find a home that fits your day",
+ "heroText": "Verified homes and offices across eight cities. Tell us what you like, and our team arranges the meeting.",
+ "announcement": "",
+ "pages": [
+  {
+   "slug": "about",
+   "title": "About Broker Dunia",
+   "body": "Broker Dunia helps buyers, renters and owners through one simple step: an enquiry.\n\nOur team reads every enquiry, picks a broker who knows the area, and sets up the meeting for you.\n\nThis is a design prototype. People, listings and prices shown here are samples."
+  },
+  {
+   "slug": "help",
+   "title": "Help and support",
+   "body": "To ask about a home, open it and fill the enquiry form.\n\nYou get a reference number that starts with BD. Use it with the last four digits of your mobile number on the Track enquiry page.\n\nIf a listing looks wrong, use Report on that page and our team will review it."
+  },
+  {
+   "slug": "safety",
+   "title": "Staying safe",
+   "body": "Do not pay a token amount before you have seen the property and checked the documents.\n\nYour mobile number is seen only by our admin team. Brokers receive your name and requirement, not your number.\n\nMeetings are always arranged by our team."
+  },
+  {
+   "slug": "privacy",
+   "title": "Privacy",
+   "body": "This prototype stores its data only in your own browser. Nothing is sent to a server.\n\nUse Reset demo in the bar at the top of the page to clear everything."
+  },
+  {
+   "slug": "terms",
+   "title": "Terms of use",
+   "body": "This is a prototype for demonstration. Listings, builders, payments and verification are simulated and carry no legal effect. Builder names are used as examples only and do not mean these builders are offering the homes shown."
+  }
+ ]
+}

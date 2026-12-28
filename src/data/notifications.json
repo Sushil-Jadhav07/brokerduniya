@@ -1,0 +1,72 @@
+[
+ {
+  "id": "n1",
+  "to": "c1",
+  "title": "Your meeting is set",
+  "body": "Please confirm the date and time.",
+  "href": "/account/enquiries",
+  "kind": "meeting",
+  "minsAgo": 95,
+  "read": false
+ },
+ {
+  "id": "n2",
+  "to": "c1",
+  "title": "New homes in Bandra West",
+  "body": "2 new listings match your saved search.",
+  "href": "/search?city=Mumbai&q=Bandra+West&purpose=Buy",
+  "kind": "listing",
+  "minsAgo": 1300,
+  "read": true
+ },
+ {
+  "id": "n3",
+  "to": "a1",
+  "title": "Listing rejected",
+  "body": "Office floor above the station needs new photos.",
+  "href": "/broker/properties?status=Rejected",
+  "kind": "listing",
+  "minsAgo": 700,
+  "read": false
+ },
+ {
+  "id": "n4",
+  "to": "a1",
+  "title": "New client from admin",
+  "body": "Please accept or decline.",
+  "href": "/broker/clients",
+  "kind": "enquiry",
+  "minsAgo": 60,
+  "read": false
+ },
+ {
+  "id": "n5",
+  "to": "admin",
+  "title": "4 new enquiries",
+  "body": "Review them and choose a broker.",
+  "href": "/admin/enquiries",
+  "kind": "enquiry",
+  "minsAgo": 40,
+  "read": false
+ },
+ {
+  "id": "n6",
+  "to": "admin",
+  "title": "3 listings waiting for approval",
+  "body": "The oldest was submitted 3 days ago.",
+  "href": "/admin/approvals",
+  "kind": "listing",
+  "minsAgo": 180,
+  "read": false
+ },
+ {
+  "id": "n7",
+  "to": "admin",
+  "title": "2 brokers waiting for verification",
+  "body": "Prakash Shetty and Zoya Ansari submitted documents.",
+  "href": "/admin/verification",
+  "kind": "account",
+  "minsAgo": 900,
+  "read": false
+ }
+]

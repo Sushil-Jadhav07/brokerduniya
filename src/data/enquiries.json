@@ -1,0 +1,1144 @@
+[
+ {
+  "id": "e1",
+  "ref": "BD-4101",
+  "kind": "Buy",
+  "propertyId": "p1",
+  "customerId": "c1",
+  "name": "Aarav Mehta",
+  "mobile": "5555010000",
+  "message": "We would like to move in by next month. Please share the next steps.",
+  "status": "Meeting set",
+  "brokerId": "a1",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4101-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 420
+   },
+   {
+    "id": "BD-4101-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 360
+   },
+   {
+    "id": "BD-4101-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 270
+   },
+   {
+    "id": "BD-4101-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 270
+   },
+   {
+    "id": "BD-4101-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 160
+   }
+  ],
+  "minsAgo": 420
+ },
+ {
+  "id": "e2",
+  "ref": "BD-4108",
+  "kind": "Buy",
+  "propertyId": "p9",
+  "customerId": "c6",
+  "name": "Kavya Hegde",
+  "mobile": "5555013711",
+  "message": "Please confirm the maintenance charges and parking.",
+  "status": "New",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4108-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 1440
+   }
+  ],
+  "minsAgo": 1440
+ },
+ {
+  "id": "e3",
+  "ref": "BD-4115",
+  "kind": "Rent",
+  "propertyId": "p15",
+  "customerId": "c1",
+  "name": "Aarav Mehta",
+  "mobile": "5555017422",
+  "message": "Is there room to negotiate? We can decide quickly.",
+  "status": "Broker assigned",
+  "brokerId": "a6",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4115-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 2460
+   },
+   {
+    "id": "BD-4115-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 2400
+   },
+   {
+    "id": "BD-4115-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Meher Qureshi.",
+    "minsAgo": 2310
+   },
+   {
+    "id": "BD-4115-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 2310
+   }
+  ],
+  "minsAgo": 2460
+ },
+ {
+  "id": "e4",
+  "ref": "BD-4122",
+  "kind": "Buy",
+  "propertyId": "p2",
+  "customerId": "c14",
+  "name": "Lakshmi Menon",
+  "mobile": "5555021133",
+  "message": "We are a family of four looking for a quiet building.",
+  "status": "Completed",
+  "brokerId": "a1",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4122-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 3480
+   },
+   {
+    "id": "BD-4122-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 3420
+   },
+   {
+    "id": "BD-4122-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 3330
+   },
+   {
+    "id": "BD-4122-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 3330
+   },
+   {
+    "id": "BD-4122-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 3220
+   },
+   {
+    "id": "BD-4122-5",
+    "by": "system",
+    "audience": "all",
+    "text": "Meeting completed. Tell us if you want to go ahead.",
+    "minsAgo": 1480
+   }
+  ],
+  "minsAgo": 3480
+ },
+ {
+  "id": "e5",
+  "ref": "BD-4129",
+  "kind": "Rent",
+  "propertyId": "p24",
+  "customerId": "c4",
+  "name": "Sneha Patil",
+  "mobile": "5555024844",
+  "message": "I would like to see the home this weekend.",
+  "status": "Meeting set",
+  "brokerId": "a8",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4129-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 4500
+   },
+   {
+    "id": "BD-4129-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 4440
+   },
+   {
+    "id": "BD-4129-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Tara Joshi.",
+    "minsAgo": 4350
+   },
+   {
+    "id": "BD-4129-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 4350
+   },
+   {
+    "id": "BD-4129-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 4240
+   }
+  ],
+  "minsAgo": 4500
+ },
+ {
+  "id": "e6",
+  "ref": "BD-4136",
+  "kind": "Rent",
+  "propertyId": "p29",
+  "customerId": "c8",
+  "name": "Aditi Kale",
+  "mobile": "5555028555",
+  "message": "What is the earliest possession date?",
+  "status": "In review",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4136-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 5520
+   },
+   {
+    "id": "BD-4136-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 5460
+   }
+  ],
+  "minsAgo": 5520
+ },
+ {
+  "id": "e7",
+  "ref": "BD-4143",
+  "kind": "Buy",
+  "propertyId": "p3",
+  "customerId": "c12",
+  "name": "Neha Agarwal",
+  "mobile": "5555032266",
+  "message": "Is the society pet-friendly?",
+  "status": "Broker assigned",
+  "brokerId": "a1",
+  "brokerState": "Waiting",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4143-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 6540
+   },
+   {
+    "id": "BD-4143-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 6480
+   },
+   {
+    "id": "BD-4143-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 6390
+   },
+   {
+    "id": "BD-4143-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 6390
+   }
+  ],
+  "minsAgo": 6540
+ },
+ {
+  "id": "e8",
+  "ref": "BD-4150",
+  "kind": "Buy",
+  "propertyId": "p47",
+  "customerId": "c2",
+  "name": "Priya Raghavan",
+  "mobile": "5555035977",
+  "message": "We would like to move in by next month. Please share the next steps.",
+  "status": "Meeting set",
+  "brokerId": "a2",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4150-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 7560
+   },
+   {
+    "id": "BD-4150-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 7500
+   },
+   {
+    "id": "BD-4150-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Naina Kapoor.",
+    "minsAgo": 7410
+   },
+   {
+    "id": "BD-4150-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 7410
+   },
+   {
+    "id": "BD-4150-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 7300
+   }
+  ],
+  "minsAgo": 7560
+ },
+ {
+  "id": "e9",
+  "ref": "BD-4157",
+  "kind": "Buy",
+  "propertyId": "p1",
+  "customerId": "c6",
+  "name": "Kavya Hegde",
+  "mobile": "5555039688",
+  "message": "Please confirm the maintenance charges and parking.",
+  "status": "New",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4157-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 8580
+   }
+  ],
+  "minsAgo": 8580
+ },
+ {
+  "id": "e10",
+  "ref": "BD-4164",
+  "kind": "Buy",
+  "propertyId": "p5",
+  "customerId": "c10",
+  "name": "Pooja Malhotra",
+  "mobile": "5555043399",
+  "message": "Is there room to negotiate? We can decide quickly.",
+  "status": "Closed",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4164-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 9600
+   },
+   {
+    "id": "BD-4164-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 9540
+   },
+   {
+    "id": "BD-4164-2",
+    "by": "admin",
+    "audience": "all",
+    "text": "Closed because the requirement changed.",
+    "minsAgo": 9200
+   }
+  ],
+  "minsAgo": 9600
+ },
+ {
+  "id": "e11",
+  "ref": "BD-4171",
+  "kind": "Rent",
+  "propertyId": "p11",
+  "customerId": "c14",
+  "name": "Lakshmi Menon",
+  "mobile": "5555047110",
+  "message": "We are a family of four looking for a quiet building.",
+  "status": "Meeting set",
+  "brokerId": "a7",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4171-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 10620
+   },
+   {
+    "id": "BD-4171-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 10560
+   },
+   {
+    "id": "BD-4171-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Arjun Sethi.",
+    "minsAgo": 10470
+   },
+   {
+    "id": "BD-4171-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 10470
+   },
+   {
+    "id": "BD-4171-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 10360
+   }
+  ],
+  "minsAgo": 10620
+ },
+ {
+  "id": "e12",
+  "ref": "BD-4178",
+  "kind": "Rent",
+  "propertyId": "p16",
+  "customerId": "c4",
+  "name": "Sneha Patil",
+  "mobile": "5555050821",
+  "message": "I would like to see the home this weekend.",
+  "status": "Completed",
+  "brokerId": "a9",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4178-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 11640
+   },
+   {
+    "id": "BD-4178-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 11580
+   },
+   {
+    "id": "BD-4178-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Prakash Shetty.",
+    "minsAgo": 11490
+   },
+   {
+    "id": "BD-4178-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 11490
+   },
+   {
+    "id": "BD-4178-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 11380
+   },
+   {
+    "id": "BD-4178-5",
+    "by": "system",
+    "audience": "all",
+    "text": "Meeting completed. Tell us if you want to go ahead.",
+    "minsAgo": 9640
+   }
+  ],
+  "minsAgo": 11640
+ },
+ {
+  "id": "e13",
+  "ref": "BD-4185",
+  "kind": "Rent",
+  "propertyId": "p7",
+  "customerId": "c8",
+  "name": "Aditi Kale",
+  "mobile": "5555054532",
+  "message": "What is the earliest possession date?",
+  "status": "Broker assigned",
+  "brokerId": "a1",
+  "brokerState": "Waiting",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4185-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 12660
+   },
+   {
+    "id": "BD-4185-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 12600
+   },
+   {
+    "id": "BD-4185-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 12510
+   },
+   {
+    "id": "BD-4185-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 12510
+   }
+  ],
+  "minsAgo": 12660
+ },
+ {
+  "id": "e14",
+  "ref": "BD-4192",
+  "kind": "Buy",
+  "propertyId": "p26",
+  "customerId": "c1",
+  "name": "Aarav Mehta",
+  "mobile": "5555058243",
+  "message": "Is the society pet-friendly?",
+  "status": "New",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4192-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 13680
+   }
+  ],
+  "minsAgo": 13680
+ },
+ {
+  "id": "e15",
+  "ref": "BD-4199",
+  "kind": "Buy",
+  "propertyId": "p31",
+  "customerId": "c2",
+  "name": "Priya Raghavan",
+  "mobile": "5555061954",
+  "message": "We would like to move in by next month. Please share the next steps.",
+  "status": "Meeting set",
+  "brokerId": "a4",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4199-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 14700
+   },
+   {
+    "id": "BD-4199-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 14640
+   },
+   {
+    "id": "BD-4199-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Ishita Rao.",
+    "minsAgo": 14550
+   },
+   {
+    "id": "BD-4199-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 14550
+   },
+   {
+    "id": "BD-4199-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 14440
+   }
+  ],
+  "minsAgo": 14700
+ },
+ {
+  "id": "e16",
+  "ref": "BD-4206",
+  "kind": "Rent",
+  "propertyId": "p37",
+  "customerId": "c6",
+  "name": "Kavya Hegde",
+  "mobile": "5555065665",
+  "message": "Please confirm the maintenance charges and parking.",
+  "status": "In review",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4206-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 15720
+   },
+   {
+    "id": "BD-4206-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 15660
+   }
+  ],
+  "minsAgo": 15720
+ },
+ {
+  "id": "e17",
+  "ref": "BD-4213",
+  "kind": "Rent",
+  "propertyId": "p49",
+  "customerId": "c10",
+  "name": "Pooja Malhotra",
+  "mobile": "5555069376",
+  "message": "Is there room to negotiate? We can decide quickly.",
+  "status": "Completed",
+  "brokerId": "a2",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4213-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 16740
+   },
+   {
+    "id": "BD-4213-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 16680
+   },
+   {
+    "id": "BD-4213-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Naina Kapoor.",
+    "minsAgo": 16590
+   },
+   {
+    "id": "BD-4213-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 16590
+   },
+   {
+    "id": "BD-4213-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 16480
+   },
+   {
+    "id": "BD-4213-5",
+    "by": "system",
+    "audience": "all",
+    "text": "Meeting completed. Tell us if you want to go ahead.",
+    "minsAgo": 14740
+   }
+  ],
+  "minsAgo": 16740
+ },
+ {
+  "id": "e18",
+  "ref": "BD-4220",
+  "kind": "Buy",
+  "propertyId": "p3",
+  "customerId": "c14",
+  "name": "Lakshmi Menon",
+  "mobile": "5555073087",
+  "message": "We are a family of four looking for a quiet building.",
+  "status": "Meeting set",
+  "brokerId": "a1",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4220-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 17760
+   },
+   {
+    "id": "BD-4220-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 17700
+   },
+   {
+    "id": "BD-4220-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 17610
+   },
+   {
+    "id": "BD-4220-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 17610
+   },
+   {
+    "id": "BD-4220-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 17500
+   }
+  ],
+  "minsAgo": 17760
+ },
+ {
+  "id": "e19",
+  "ref": "BD-4227",
+  "kind": "Buy",
+  "propertyId": "p2",
+  "customerId": "c4",
+  "name": "Sneha Patil",
+  "mobile": "5555076798",
+  "message": "I would like to see the home this weekend.",
+  "status": "Broker assigned",
+  "brokerId": "a1",
+  "brokerState": "Waiting",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4227-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 18780
+   },
+   {
+    "id": "BD-4227-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 18720
+   },
+   {
+    "id": "BD-4227-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 18630
+   },
+   {
+    "id": "BD-4227-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 18630
+   }
+  ],
+  "minsAgo": 18780
+ },
+ {
+  "id": "e20",
+  "ref": "BD-4234",
+  "kind": "Buy",
+  "propertyId": "p13",
+  "customerId": "c8",
+  "name": "Aditi Kale",
+  "mobile": "5555080509",
+  "message": "What is the earliest possession date?",
+  "status": "New",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4234-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 19800
+   }
+  ],
+  "minsAgo": 19800
+ },
+ {
+  "id": "e21",
+  "ref": "BD-4241",
+  "kind": "Buy",
+  "propertyId": "p18",
+  "customerId": "c12",
+  "name": "Neha Agarwal",
+  "mobile": "5555084220",
+  "message": "Is the society pet-friendly?",
+  "status": "Meeting set",
+  "brokerId": "a6",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4241-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 20820
+   },
+   {
+    "id": "BD-4241-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 20760
+   },
+   {
+    "id": "BD-4241-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Meher Qureshi.",
+    "minsAgo": 20670
+   },
+   {
+    "id": "BD-4241-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 20670
+   },
+   {
+    "id": "BD-4241-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 20560
+   }
+  ],
+  "minsAgo": 20820
+ },
+ {
+  "id": "e22",
+  "ref": "BD-4248",
+  "kind": "Buy",
+  "propertyId": "p3",
+  "customerId": "c2",
+  "name": "Priya Raghavan",
+  "mobile": "5555087931",
+  "message": "We would like to move in by next month. Please share the next steps.",
+  "status": "Closed",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4248-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 21840
+   },
+   {
+    "id": "BD-4248-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 21780
+   },
+   {
+    "id": "BD-4248-2",
+    "by": "admin",
+    "audience": "all",
+    "text": "Closed because the requirement changed.",
+    "minsAgo": 21440
+   }
+  ],
+  "minsAgo": 21840
+ },
+ {
+  "id": "e23",
+  "ref": "BD-4255",
+  "kind": "Rent",
+  "propertyId": "p28",
+  "customerId": "c6",
+  "name": "Kavya Hegde",
+  "mobile": "5555091642",
+  "message": "Please confirm the maintenance charges and parking.",
+  "status": "Completed",
+  "brokerId": "a3",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4255-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 22860
+   },
+   {
+    "id": "BD-4255-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 22800
+   },
+   {
+    "id": "BD-4255-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Kabir Nair.",
+    "minsAgo": 22710
+   },
+   {
+    "id": "BD-4255-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 22710
+   },
+   {
+    "id": "BD-4255-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 22600
+   },
+   {
+    "id": "BD-4255-5",
+    "by": "system",
+    "audience": "all",
+    "text": "Meeting completed. Tell us if you want to go ahead.",
+    "minsAgo": 20860
+   }
+  ],
+  "minsAgo": 22860
+ },
+ {
+  "id": "e24",
+  "ref": "BD-4262",
+  "kind": "Buy",
+  "propertyId": "p33",
+  "customerId": "c10",
+  "name": "Pooja Malhotra",
+  "mobile": "5555095353",
+  "message": "Is there room to negotiate? We can decide quickly.",
+  "status": "Broker assigned",
+  "brokerId": "a2",
+  "brokerState": "Waiting",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4262-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 23880
+   },
+   {
+    "id": "BD-4262-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 23820
+   },
+   {
+    "id": "BD-4262-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Naina Kapoor.",
+    "minsAgo": 23730
+   },
+   {
+    "id": "BD-4262-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 23730
+   }
+  ],
+  "minsAgo": 23880
+ },
+ {
+  "id": "e25",
+  "ref": "BD-4269",
+  "kind": "Buy",
+  "propertyId": "p5",
+  "customerId": "c14",
+  "name": "Lakshmi Menon",
+  "mobile": "5555099064",
+  "message": "We are a family of four looking for a quiet building.",
+  "status": "Meeting set",
+  "brokerId": "a1",
+  "brokerState": "Accepted",
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4269-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 24900
+   },
+   {
+    "id": "BD-4269-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 24840
+   },
+   {
+    "id": "BD-4269-2",
+    "by": "admin",
+    "audience": "staff",
+    "text": "Shared with Rohan Deshmukh.",
+    "minsAgo": 24750
+   },
+   {
+    "id": "BD-4269-3",
+    "by": "system",
+    "audience": "all",
+    "text": "A broker has been matched to your enquiry.",
+    "minsAgo": 24750
+   },
+   {
+    "id": "BD-4269-4",
+    "by": "admin",
+    "audience": "all",
+    "text": "Your meeting is set. Please check the date and time.",
+    "minsAgo": 24640
+   }
+  ],
+  "minsAgo": 24900
+ },
+ {
+  "id": "e26",
+  "ref": "BD-4276",
+  "kind": "Buy",
+  "propertyId": "p51",
+  "customerId": "c4",
+  "name": "Sneha Patil",
+  "mobile": "5555012775",
+  "message": "I would like to see the home this weekend.",
+  "status": "In review",
+  "brokerId": null,
+  "brokerState": null,
+  "declinedBy": [],
+  "updates": [
+   {
+    "id": "BD-4276-0",
+    "by": "system",
+    "audience": "all",
+    "text": "Enquiry received.",
+    "minsAgo": 25920
+   },
+   {
+    "id": "BD-4276-1",
+    "by": "admin",
+    "audience": "all",
+    "text": "Our team is reviewing your requirement.",
+    "minsAgo": 25860
+   }
+  ],
+  "minsAgo": 25920
+ }
+]

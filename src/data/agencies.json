@@ -1,0 +1,42 @@
+[
+ {
+  "id": "g1",
+  "name": "Harbourline Realty",
+  "city": "Mumbai",
+  "founded": 2009,
+  "about": "Sea-facing and premium homes across the western suburbs.",
+  "status": "Active"
+ },
+ {
+  "id": "g2",
+  "name": "Banyan & Stone",
+  "city": "Pune",
+  "founded": 2013,
+  "about": "Family homes and gated communities in Pune.",
+  "status": "Active"
+ },
+ {
+  "id": "g3",
+  "name": "Deccan Square Advisors",
+  "city": "Bengaluru",
+  "founded": 2011,
+  "about": "Residential and workspace advisory for growing teams.",
+  "status": "Active"
+ },
+ {
+  "id": "g4",
+  "name": "Northfield Estates",
+  "city": "Delhi",
+  "founded": 2006,
+  "about": "Independent floors and builder homes in South Delhi.",
+  "status": "Active"
+ },
+ {
+  "id": "g5",
+  "name": "Creekside Property Partners",
+  "city": "Navi Mumbai",
+  "founded": 2015,
+  "about": "Planned-township specialists for Navi Mumbai and Thane.",
+  "status": "Active"
+ }
+]

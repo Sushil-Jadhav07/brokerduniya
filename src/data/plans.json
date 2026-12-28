@@ -1,0 +1,45 @@
+[
+ {
+  "id": "p1",
+  "name": "Starter",
+  "price": 1499,
+  "listings": 5,
+  "featured": 0,
+  "features": [
+   "5 active listings",
+   "Clients matched by our team",
+   "Basic listing analytics"
+  ],
+  "active": true
+ },
+ {
+  "id": "p2",
+  "name": "Professional",
+  "price": 3999,
+  "listings": 20,
+  "featured": 3,
+  "features": [
+   "20 active listings",
+   "3 featured placements",
+   "Enquiry and visit analytics",
+   "Priority approval queue"
+  ],
+  "active": true,
+  "popular": true
+ },
+ {
+  "id": "p3",
+  "name": "Premium",
+  "price": 8999,
+  "listings": 75,
+  "featured": 10,
+  "features": [
+   "75 active listings",
+   "10 featured placements",
+   "Agency-level analytics",
+   "Dedicated account manager",
+   "Homepage agent spotlight"
+  ],
+  "active": true
+ }
+]

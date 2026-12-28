@@ -1,0 +1,50 @@
+[
+ {
+  "id": "t1",
+  "name": "Apartment",
+  "group": "Residential",
+  "active": true
+ },
+ {
+  "id": "t2",
+  "name": "Villa",
+  "group": "Residential",
+  "active": true
+ },
+ {
+  "id": "t3",
+  "name": "Builder floor",
+  "group": "Residential",
+  "active": true
+ },
+ {
+  "id": "t4",
+  "name": "Penthouse",
+  "group": "Residential",
+  "active": true
+ },
+ {
+  "id": "t5",
+  "name": "Studio",
+  "group": "Residential",
+  "active": true
+ },
+ {
+  "id": "t6",
+  "name": "Plot",
+  "group": "Residential",
+  "active": true
+ },
+ {
+  "id": "t7",
+  "name": "Office space",
+  "group": "Commercial",
+  "active": true
+ },
+ {
+  "id": "t8",
+  "name": "Retail shop",
+  "group": "Commercial",
+  "active": true
+ }
+]

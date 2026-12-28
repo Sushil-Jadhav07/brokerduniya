@@ -1,0 +1,25 @@
+import { Link, useNavigate, useSearchParams } from "react-router";
+import { ArrowLeft, Check, ClipboardCheck, X } from "lucide-react";
+import { useState } from "react";
+import { toast } from "sonner";
+import { LISTING_REASONS, PropertyCell, ReasonDialog } from "@/components/dashboard/admin-bits";
+import { PropertyView } from "@/components/property/property-view";
+import { EmptyState, PageHeader, Panel } from "@/components/shared/bits";
+import { DataTable } from "@/components/shared/data-table";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { findContactDetails } from "@/lib/contact-shield";
+import { ago, inr, inrFull, priceLabel } from "@/lib/format";
+import { useDB } from "@/lib/store";
+import { propertyService } from "@/services/properties";
+import { agentOf } from "@/services/selectors";
+import type { Property } from "@/types";
+export default function Page() {
+  const db = useDB(), navigate = useNavigate(), id = useSearchParams()[0].get("id"), [bad, setBad] = useState<string | null>(null), rows = db.properties.filter((p) => p.status === "Pending Approval"), p = rows.find((x) => x.id === id);
+  const approve = (x: Property) => { propertyService.approve(x.id); toast.success("Listing approved and live", { action: { label: "View", onClick: () => navigate(`/properties/${x.id}`) } }); if (id) navigate("/admin/approvals", { replace: true, preventScrollReset: true }); };
+  const checks = (x: Property) => { const peers = db.properties.filter((y) => y.id !== x.id && y.status === "Published" && y.city === x.city && y.purpose === x.purpose && y.category === x.category), avg = peers.reduce((n, y) => n + y.price / y.area, 0) / (peers.length || 1), r = x.price / x.area, off = peers.length ? Math.round((r / avg - 1) * 100) : 0; return [{ ok: x.images.length >= 3, t: x.images.length >= 3 ? `${x.images.length} photos` : `Only ${x.images.length} photo${x.images.length === 1 ? "" : "s"}` }, { ok: x.description.length >= 80, t: x.description.length >= 80 ? "Full description" : "Short description" }, { ok: !findContactDetails(`${x.title} ${x.description}`), t: "Contact details check" }, { ok: agentOf(db, x.agentId)?.verification === "Verified", t: "Verified broker" }, { ok: Math.abs(off) < 60, t: peers.length ? `${inrFull(r)} per sq ft, ${Math.abs(off)}% ${off >= 0 ? "above" : "below"} city average` : `${inr(x.price)}, no local comparison` }]; };
+  return <>{p ? <><div className="sticky top-14 z-20 -mx-4 -mt-5 mb-5 flex flex-wrap items-center justify-between gap-3 border-b bg-card px-4 py-3 md:-mx-6 md:-mt-6 md:px-6"><Button asChild variant="ghost" size="sm"><Link to="/admin/approvals"><ArrowLeft />Back to queue</Link></Button><div className="flex gap-2"><Button variant="outline" onClick={() => setBad(p.id)}><X />Reject</Button><Button onClick={() => approve(p)}><Check />Approve listing</Button></div></div>
+      <Panel className="mb-5 p-4 md:p-5"><p className="text-sm">Submitted by <Link to={`/admin/brokers/${p.agentId}`} className="font-bold hover:underline">{agentOf(db, p.agentId)?.name}</Link></p><ul className="mt-3 flex flex-wrap gap-2">{checks(p).map((c) => <li key={c.t}><Badge tone={c.ok ? "green" : "amber"}>{c.ok ? <Check /> : <X />}{c.t}</Badge></li>)}</ul></Panel><div className="overflow-clip rounded-2xl border bg-background pb-6 [&_.wrap-page]:px-4 md:[&_.wrap-page]:px-6"><PropertyView p={p} preview /></div></>
+    : <><PageHeader title="Listing approvals" body="Open a listing to see it as customers will, then approve it or send it back." />{rows.length ? <DataTable rows={rows} noun="listing" search={(x) => `${x.title} ${x.locality} ${agentOf(db, x.agentId)?.name}`} searchLabel="Search the queue" filters={[{ key: "c", label: "City", options: db.cities.map((c) => c.name), value: (x) => x.city }]} columns={[{ key: "p", header: "Property", cell: (x) => <PropertyCell p={x} href={`/admin/approvals?id=${x.id}`} />, sort: (x) => x.title }, { key: "a", header: "Broker", cell: (x) => agentOf(db, x.agentId)?.name }, { key: "pr", header: "Price", sort: (x) => x.price, cell: (x) => <span className="font-semibold">{priceLabel(x)}</span> }, { key: "d", header: "Submitted", sort: (x) => x.createdAt, cell: (x) => ago(x.createdAt) }, { key: "r", header: "Decision", cell: (x) => <Button asChild size="sm" variant="outline"><Link to={`/admin/approvals?id=${x.id}`}>Review</Link></Button> }]} actions={(x) => [{ label: "Approve", icon: Check, onSelect: () => approve(x) }, { label: "Reject", icon: X, danger: true, onSelect: () => setBad(x.id) }]} /> : <EmptyState icon={ClipboardCheck} title="The queue is clear" body="Listings submitted by brokers appear here." />}</>}
+    <ReasonDialog open={!!bad} onClose={() => setBad(null)} title="Send this listing back?" action="Reject listing" presets={LISTING_REASONS} onSubmit={(r) => { propertyService.reject(bad!, r); toast("Listing rejected and broker told"); if (id) navigate("/admin/approvals", { replace: true, preventScrollReset: true }); }} /></>;
+}

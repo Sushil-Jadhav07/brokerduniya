@@ -1,0 +1,4119 @@
+[
+ {
+  "id": "p1",
+  "title": "Sea-view 4 BHK with wraparound deck",
+  "building": "Marlin Point",
+  "builderId": "lodha",
+  "city": "Mumbai",
+  "locality": "Worli",
+  "lat": 19.01641,
+  "lng": 72.82417,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 4,
+  "bathrooms": 5,
+  "area": 3250,
+  "price": 184500000,
+  "deposit": 0,
+  "maintenance": 19500,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 11,
+  "totalFloors": 12,
+  "ageYears": 4,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "tower-02.webp",
+   "living-04.webp",
+   "kitchen-01.webp",
+   "bed-01.webp",
+   "dining-01.webp",
+   "bath-01.webp",
+   "bed-05.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Clubhouse",
+   "EV charging",
+   "Terrace deck",
+   "Concierge",
+   "Landscaped garden",
+   "Gymnasium"
+  ],
+  "description": "Sea-view 4 BHK with wraparound deck at Marlin Point, Worli. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 4.0
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.7
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.7
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 0.7
+   }
+  ],
+  "views": 2364,
+  "enquiries": 37,
+  "daysAgo": 2
+ },
+ {
+  "id": "p2",
+  "title": "Corner 3 BHK near Carter Road",
+  "building": "Tamarind Court",
+  "builderId": "oberoi-realty",
+  "city": "Mumbai",
+  "locality": "Bandra West",
+  "lat": 19.06585,
+  "lng": 72.83157,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1680,
+  "price": 97500000,
+  "deposit": 0,
+  "maintenance": 6700,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 6,
+  "totalFloors": 24,
+  "ageYears": 4,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "living-01.webp",
+   "living-06.webp",
+   "kitchen-02.webp",
+   "bed-02.webp",
+   "dining-02.webp",
+   "bath-02.webp",
+   "bed-06.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Concierge",
+   "Children's play area",
+   "Terrace deck",
+   "EV charging",
+   "Indoor games",
+   "Landscaped garden"
+  ],
+  "description": "Corner 3 BHK near Carter Road at Tamarind Court, Bandra West. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.1
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.9
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.2
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 0.6
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.9
+   }
+  ],
+  "views": 1680,
+  "enquiries": 34,
+  "daysAgo": 9
+ },
+ {
+  "id": "p3",
+  "title": "Lake-facing 2 BHK in Powai",
+  "building": "Willow Terraces",
+  "builderId": "hiranandani",
+  "city": "Mumbai",
+  "locality": "Powai",
+  "lat": 19.12019,
+  "lng": 72.90777,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 1040,
+  "price": 28500000,
+  "deposit": 0,
+  "maintenance": 8300,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 20,
+  "totalFloors": 29,
+  "ageYears": 3,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "tower-04.webp",
+   "living-08.webp",
+   "kitchen-03.webp",
+   "bed-03.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-07.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Terrace deck",
+   "Clubhouse",
+   "Gymnasium",
+   "Indoor games",
+   "EV charging",
+   "Landscaped garden"
+  ],
+  "description": "Lake-facing 2 BHK in Powai at Willow Terraces, Powai. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.0
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 4.1
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 0.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.8
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.2
+   }
+  ],
+  "views": 857,
+  "enquiries": 25,
+  "daysAgo": 1
+ },
+ {
+  "id": "p4",
+  "title": "Furnished 2 BHK close to the metro",
+  "building": "Saffron Heights",
+  "builderId": "rustomjee",
+  "city": "Mumbai",
+  "locality": "Andheri West",
+  "lat": 19.13328,
+  "lng": 72.839,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 890,
+  "price": 78000,
+  "deposit": 234000,
+  "maintenance": 5300,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 7,
+  "totalFloors": 33,
+  "ageYears": 8,
+  "parking": 1,
+  "verified": false,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a7",
+  "images": [
+   "living-05.webp",
+   "living-10.webp",
+   "kitchen-04.webp",
+   "bed-04.webp",
+   "dining-04.webp",
+   "bath-04.webp",
+   "bed-08.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Indoor games",
+   "Jogging track",
+   "Swimming pool"
+  ],
+  "description": "Furnished 2 BHK close to the metro at Saffron Heights, Andheri West. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 0.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.9
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.8
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 0.3
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 0.6
+   }
+  ],
+  "views": 1345,
+  "enquiries": 23,
+  "daysAgo": 4
+ },
+ {
+  "id": "p5",
+  "title": "Penthouse with private terrace",
+  "building": "The Alcove",
+  "builderId": "godrej-properties",
+  "city": "Mumbai",
+  "locality": "Lower Parel",
+  "lat": 18.99946,
+  "lng": 72.83166,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Penthouse",
+  "bhk": 4,
+  "bathrooms": 5,
+  "area": 4100,
+  "price": 265000000,
+  "deposit": 0,
+  "maintenance": 32800,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 11,
+  "totalFloors": 24,
+  "ageYears": 2,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "tower-05.webp",
+   "living-12.webp",
+   "kitchen-05.webp",
+   "bed-05.webp",
+   "dining-05.webp",
+   "bath-05.webp",
+   "bed-09.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Jogging track",
+   "Concierge",
+   "EV charging",
+   "Landscaped garden",
+   "Indoor games",
+   "Children's play area"
+  ],
+  "description": "Penthouse with private terrace at The Alcove, Lower Parel. The home takes the full top floor, with a private lift lobby and a terrace deep enough for a dining table and planters. Ceilings are 11 feet in the main room. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.3
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.9
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.2
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.8
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.7
+   }
+  ],
+  "views": 1251,
+  "enquiries": 22,
+  "daysAgo": 21
+ },
+ {
+  "id": "p6",
+  "title": "Beachside 3 BHK on a quiet lane",
+  "building": "Coral Row",
+  "builderId": "tata-housing",
+  "city": "Mumbai",
+  "locality": "Juhu",
+  "lat": 19.10845,
+  "lng": 72.83383,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1550,
+  "price": 215000,
+  "deposit": 645000,
+  "maintenance": 9300,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 22,
+  "totalFloors": 29,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a7",
+  "images": [
+   "living-08.webp",
+   "living-14.webp",
+   "kitchen-06.webp",
+   "bed-06.webp",
+   "dining-06.webp",
+   "bath-06.webp",
+   "bed-10.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "EV charging",
+   "Terrace deck",
+   "Landscaped garden",
+   "Clubhouse"
+  ],
+  "description": "Beachside 3 BHK on a quiet lane at Coral Row, Juhu. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.6
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.5
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 0.8
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.2
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 3.6
+   }
+  ],
+  "views": 1008,
+  "enquiries": 32,
+  "daysAgo": 7
+ },
+ {
+  "id": "p7",
+  "title": "Plug-and-play office, 42 desks",
+  "building": "Meridian Works",
+  "builderId": "lodha",
+  "city": "Mumbai",
+  "locality": "Bandra Kurla Complex",
+  "lat": 19.07084,
+  "lng": 72.87078,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Office space",
+  "bhk": 0,
+  "bathrooms": 2,
+  "area": 2600,
+  "price": 620000,
+  "deposit": 1860000,
+  "maintenance": 15600,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "South-east",
+  "floor": 33,
+  "totalFloors": 34,
+  "ageYears": 6,
+  "parking": 1,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "office-02.webp",
+   "office-07.webp",
+   "office-10.webp",
+   "office-05.webp"
+  ],
+  "amenities": [
+   "Central air conditioning",
+   "24x7 security",
+   "Lift",
+   "Visitor parking",
+   "Cafeteria",
+   "Fibre internet"
+  ],
+  "description": "Plug-and-play office, 42 desks at Meridian Works, Bandra Kurla Complex. The floor plate is regular and column-light, with meeting rooms along the core and workstations by the windows. Reception and pantry are in place. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.5
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.7
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 2.9
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.4
+   }
+  ],
+  "views": 1518,
+  "enquiries": 34,
+  "daysAgo": 4
+ },
+ {
+  "id": "p8",
+  "title": "Garden-facing 1 BHK for first-time buyers",
+  "building": "Fernleigh",
+  "builderId": "oberoi-realty",
+  "city": "Mumbai",
+  "locality": "Borivali West",
+  "lat": 19.2366,
+  "lng": 72.84504,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 1,
+  "bathrooms": 1,
+  "area": 520,
+  "price": 11200000,
+  "deposit": 0,
+  "maintenance": 3100,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "West",
+  "floor": 8,
+  "totalFloors": 8,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a7",
+  "images": [
+   "tower-07.webp",
+   "living-03.webp",
+   "kitchen-08.webp",
+   "bed-08.webp",
+   "dining-08.webp",
+   "bath-08.webp",
+   "bed-02.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Concierge",
+   "EV charging"
+  ],
+  "description": "Garden-facing 1 BHK for first-time buyers at Fernleigh, Borivali West. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.8
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.9
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 4.0
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.0
+   }
+  ],
+  "views": 568,
+  "enquiries": 11,
+  "daysAgo": 13
+ },
+ {
+  "id": "p9",
+  "title": "Bright 2 BHK near Film City",
+  "building": "Kestrel Park",
+  "builderId": "hiranandani",
+  "city": "Mumbai",
+  "locality": "Goregaon East",
+  "lat": 19.1679,
+  "lng": 72.8633,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 860,
+  "price": 19800000,
+  "deposit": 0,
+  "maintenance": 5200,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "North",
+  "floor": 13,
+  "totalFloors": 16,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a7",
+  "images": [
+   "tower-08.webp",
+   "living-05.webp",
+   "kitchen-09.webp",
+   "bed-09.webp",
+   "dining-01.webp",
+   "bath-01.webp",
+   "bed-03.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Indoor games",
+   "Swimming pool",
+   "Clubhouse"
+  ],
+  "description": "Bright 2 BHK near Film City at Kestrel Park, Goregaon East. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.6
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.0
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 1.2
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.9
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.8
+   }
+  ],
+  "views": 643,
+  "enquiries": 15,
+  "daysAgo": 17
+ },
+ {
+  "id": "p10",
+  "title": "High-street shop with double frontage",
+  "building": "Linden Arcade",
+  "builderId": "rustomjee",
+  "city": "Mumbai",
+  "locality": "Chembur",
+  "lat": 19.0588,
+  "lng": 72.90139,
+  "purpose": "Buy",
+  "category": "Commercial",
+  "type": "Retail shop",
+  "bhk": 0,
+  "bathrooms": 1,
+  "area": 640,
+  "price": 31500000,
+  "deposit": 0,
+  "maintenance": 5100,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 5,
+  "totalFloors": 18,
+  "ageYears": 2,
+  "parking": 2,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a9",
+  "images": [
+   "retail-01.webp",
+   "retail-02.webp",
+   "retail-03.webp",
+   "retail-04.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Conference room",
+   "Central air conditioning",
+   "Fibre internet",
+   "Cafeteria",
+   "24x7 security"
+  ],
+  "description": "High-street shop with double frontage at Linden Arcade, Chembur. Wide glass frontage at street level, a clear ceiling height of 13 feet and a rear service entrance. Suited to fashion, food or a clinic. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.4
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.5
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 3.8
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.6
+   }
+  ],
+  "views": 1129,
+  "enquiries": 25,
+  "daysAgo": 35
+ },
+ {
+  "id": "p11",
+  "title": "Compact studio for working professionals",
+  "building": "Kite House",
+  "builderId": "godrej-properties",
+  "city": "Mumbai",
+  "locality": "Malad West",
+  "lat": 19.18833,
+  "lng": 72.84248,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Studio",
+  "bhk": 1,
+  "bathrooms": 1,
+  "area": 380,
+  "price": 32000,
+  "deposit": 96000,
+  "maintenance": 1500,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "South-east",
+  "floor": 4,
+  "totalFloors": 33,
+  "ageYears": 3,
+  "parking": 0,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a7",
+  "images": [
+   "bed-04.webp",
+   "living-09.webp",
+   "kitchen-11.webp",
+   "bed-01.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-05.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Children's play area",
+   "EV charging",
+   "Swimming pool"
+  ],
+  "description": "Compact studio for working professionals at Kite House, Malad West. A single, well-planned room with a separate kitchenette, storage along one wall and a desk by the window. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 4.2
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.8
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.3
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.9
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.0
+   }
+  ],
+  "views": 627,
+  "enquiries": 20,
+  "daysAgo": 7
+ },
+ {
+  "id": "p12",
+  "title": "Creek-view 3 BHK with two balconies",
+  "building": "Mangrove Bay",
+  "builderId": "godrej-properties",
+  "city": "Navi Mumbai",
+  "locality": "Nerul",
+  "lat": 19.03732,
+  "lng": 73.0236,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1420,
+  "price": 23500000,
+  "deposit": 0,
+  "maintenance": 11400,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 10,
+  "totalFloors": 13,
+  "ageYears": 5,
+  "parking": 1,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a6",
+  "images": [
+   "tower-09.webp",
+   "living-11.webp",
+   "kitchen-12.webp",
+   "bed-02.webp",
+   "dining-04.webp",
+   "bath-04.webp",
+   "bed-06.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "EV charging",
+   "Indoor games",
+   "Children's play area",
+   "Concierge",
+   "Jogging track",
+   "Terrace deck"
+  ],
+  "description": "Creek-view 3 BHK with two balconies at Mangrove Bay, Nerul. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.6
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 4.1
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.3
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.5
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.1
+   }
+  ],
+  "views": 2388,
+  "enquiries": 61,
+  "daysAgo": 4
+ },
+ {
+  "id": "p13",
+  "title": "Family 2 BHK in a gated township",
+  "building": "Amaltas Grove",
+  "builderId": "lodha",
+  "city": "Navi Mumbai",
+  "locality": "Kharghar",
+  "lat": 19.04401,
+  "lng": 73.07122,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 980,
+  "price": 11800000,
+  "deposit": 0,
+  "maintenance": 5900,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "East",
+  "floor": 4,
+  "totalFloors": 11,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a6",
+  "images": [
+   "tower-10.webp",
+   "living-13.webp",
+   "kitchen-01.webp",
+   "bed-03.webp",
+   "dining-05.webp",
+   "bath-05.webp",
+   "bed-07.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Swimming pool",
+   "Indoor games",
+   "Concierge",
+   "Children's play area"
+  ],
+  "description": "Family 2 BHK in a gated township at Amaltas Grove, Kharghar. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.3
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.1
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 0.8
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.0
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.5
+   }
+  ],
+  "views": 1332,
+  "enquiries": 44,
+  "daysAgo": 12
+ },
+ {
+  "id": "p14",
+  "title": "Row house with a small garden",
+  "building": "Palm Crescent",
+  "builderId": null,
+  "city": "Navi Mumbai",
+  "locality": "Belapur",
+  "lat": 19.01991,
+  "lng": 73.04193,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Villa",
+  "bhk": 4,
+  "bathrooms": 4,
+  "area": 2350,
+  "price": 38500000,
+  "deposit": 0,
+  "maintenance": 9400,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 0,
+  "totalFloors": 2,
+  "ageYears": 1,
+  "parking": 2,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a6",
+  "images": [
+   "villa-13.webp",
+   "villa-15.webp",
+   "living-15.webp",
+   "kitchen-02.webp",
+   "bed-04.webp",
+   "dining-06.webp",
+   "bath-06.webp",
+   "bed-08.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Concierge",
+   "Swimming pool",
+   "Children's play area",
+   "Gymnasium",
+   "Jogging track",
+   "Indoor games"
+  ],
+  "description": "Row house with a small garden at Palm Crescent, Belapur. Living spaces are arranged around the garden, with bedrooms upstairs and a guest suite at ground level. There is covered parking for two cars. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.7
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 0.7
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.2
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 0.8
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.3
+   }
+  ],
+  "views": 252,
+  "enquiries": 5,
+  "daysAgo": 4
+ },
+ {
+  "id": "p15",
+  "title": "3 BHK rental beside Mini Seashore",
+  "building": "Seabird Residency",
+  "builderId": "lodha",
+  "city": "Navi Mumbai",
+  "locality": "Vashi",
+  "lat": 19.07979,
+  "lng": 73.00489,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1380,
+  "price": 68000,
+  "deposit": 204000,
+  "maintenance": 5500,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 8,
+  "totalFloors": 27,
+  "ageYears": 9,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a6",
+  "images": [
+   "living-10.webp",
+   "living-02.webp",
+   "kitchen-03.webp",
+   "bed-05.webp",
+   "dining-07.webp",
+   "bath-07.webp",
+   "bed-09.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Concierge",
+   "Terrace deck"
+  ],
+  "description": "3 BHK rental beside Mini Seashore at Seabird Residency, Vashi. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.7
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.6
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.2
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.2
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.5
+   }
+  ],
+  "views": 1264,
+  "enquiries": 42,
+  "daysAgo": 7
+ },
+ {
+  "id": "p16",
+  "title": "Warehouse-style office floor",
+  "building": "Forge 21",
+  "builderId": "godrej-properties",
+  "city": "Navi Mumbai",
+  "locality": "Vashi",
+  "lat": 19.07126,
+  "lng": 73.00392,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Office space",
+  "bhk": 0,
+  "bathrooms": 3,
+  "area": 5200,
+  "price": 390000,
+  "deposit": 1170000,
+  "maintenance": 41600,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 6,
+  "totalFloors": 12,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a9",
+  "images": [
+   "office-07.webp",
+   "office-05.webp",
+   "office-08.webp",
+   "office-11.webp",
+   "office-03.webp"
+  ],
+  "amenities": [
+   "Visitor parking",
+   "Fire safety system",
+   "Conference room",
+   "Power backup",
+   "Lift",
+   "Cafeteria"
+  ],
+  "description": "Warehouse-style office floor at Forge 21, Vashi. The floor plate is regular and column-light, with meeting rooms along the core and workstations by the windows. Reception and pantry are in place. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.9
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.0
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 0.4
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.1
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.0
+   }
+  ],
+  "views": 670,
+  "enquiries": 22,
+  "daysAgo": 23
+ },
+ {
+  "id": "p17",
+  "title": "Hill-view 3 BHK off Ghodbunder Road",
+  "building": "Rainwood Heights",
+  "builderId": "hiranandani",
+  "city": "Thane",
+  "locality": "Ghodbunder Road",
+  "lat": 19.26787,
+  "lng": 72.96902,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1290,
+  "price": 18900000,
+  "deposit": 0,
+  "maintenance": 5200,
+  "furnishing": "Semi-furnished",
+  "possession": "Under construction",
+  "facing": "East",
+  "floor": 3,
+  "totalFloors": 23,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a6",
+  "images": [
+   "tower-01.webp",
+   "living-06.webp",
+   "kitchen-05.webp",
+   "bed-07.webp",
+   "dining-01.webp",
+   "bath-01.webp",
+   "bed-01.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Jogging track",
+   "Indoor games",
+   "Landscaped garden",
+   "Concierge"
+  ],
+  "description": "Hill-view 3 BHK off Ghodbunder Road at Rainwood Heights, Ghodbunder Road. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.0
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 0.7
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 1.0
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 0.9
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.4
+   }
+  ],
+  "views": 1224,
+  "enquiries": 35,
+  "daysAgo": 10
+ },
+ {
+  "id": "p18",
+  "title": "Ready 2 BHK near the highway junction",
+  "building": "Copperleaf",
+  "builderId": "lodha",
+  "city": "Thane",
+  "locality": "Majiwada",
+  "lat": 19.22132,
+  "lng": 72.98411,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 910,
+  "price": 13600000,
+  "deposit": 0,
+  "maintenance": 5500,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 13,
+  "totalFloors": 22,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a6",
+  "images": [
+   "tower-13.webp",
+   "living-08.webp",
+   "kitchen-06.webp",
+   "bed-08.webp",
+   "dining-02.webp",
+   "bath-02.webp",
+   "bed-02.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Gymnasium",
+   "Terrace deck",
+   "Jogging track"
+  ],
+  "description": "Ready 2 BHK near the highway junction at Copperleaf, Majiwada. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.0
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.6
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 1.0
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.1
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.2
+   }
+  ],
+  "views": 980,
+  "enquiries": 23,
+  "daysAgo": 7
+ },
+ {
+  "id": "p19",
+  "title": "Furnished 1 BHK with clubhouse access",
+  "building": "Riverstone",
+  "builderId": "rustomjee",
+  "city": "Thane",
+  "locality": "Kolshet Road",
+  "lat": 19.24578,
+  "lng": 72.99724,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 1,
+  "bathrooms": 1,
+  "area": 560,
+  "price": 27500,
+  "deposit": 82500,
+  "maintenance": 3400,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 14,
+  "totalFloors": 38,
+  "ageYears": 9,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a7",
+  "images": [
+   "living-07.webp",
+   "living-10.webp",
+   "kitchen-07.webp",
+   "bed-09.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-03.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Jogging track",
+   "Gymnasium"
+  ],
+  "description": "Furnished 1 BHK with clubhouse access at Riverstone, Kolshet Road. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.2
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.3
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.5
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.9
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 3.8
+   }
+  ],
+  "views": 1468,
+  "enquiries": 48,
+  "daysAgo": 16
+ },
+ {
+  "id": "p20",
+  "title": "Courtyard villa with plunge pool",
+  "building": "Casa Neem",
+  "builderId": null,
+  "city": "Pune",
+  "locality": "Koregaon Park",
+  "lat": 18.54078,
+  "lng": 73.89795,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Villa",
+  "bhk": 5,
+  "bathrooms": 6,
+  "area": 5400,
+  "price": 142000000,
+  "deposit": 0,
+  "maintenance": 21600,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 0,
+  "totalFloors": 2,
+  "ageYears": 1,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a5",
+  "images": [
+   "villa-09.webp",
+   "villa-11.webp",
+   "living-12.webp",
+   "kitchen-08.webp",
+   "bed-10.webp",
+   "dining-04.webp",
+   "bath-04.webp",
+   "bed-04.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Concierge",
+   "Landscaped garden",
+   "Clubhouse",
+   "Swimming pool",
+   "EV charging",
+   "Jogging track"
+  ],
+  "description": "Courtyard villa with plunge pool at Casa Neem, Koregaon Park. Living spaces are arranged around the garden, with bedrooms upstairs and a guest suite at ground level. There is covered parking for two cars. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 2.5
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.4
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.8
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 4.2
+   }
+  ],
+  "views": 2040,
+  "enquiries": 57,
+  "daysAgo": 19
+ },
+ {
+  "id": "p21",
+  "title": "Modern 4 BHK villa on the Baner hill",
+  "building": "Hillcrest Lane",
+  "builderId": "godrej-properties",
+  "city": "Pune",
+  "locality": "Baner",
+  "lat": 18.56381,
+  "lng": 73.79093,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Villa",
+  "bhk": 4,
+  "bathrooms": 5,
+  "area": 3650,
+  "price": 68500000,
+  "deposit": 0,
+  "maintenance": 29200,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 0,
+  "totalFloors": 2,
+  "ageYears": 4,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a5",
+  "images": [
+   "villa-01.webp",
+   "villa-03.webp",
+   "living-14.webp",
+   "kitchen-09.webp",
+   "bed-01.webp",
+   "dining-05.webp",
+   "bath-05.webp",
+   "bed-05.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Swimming pool",
+   "Gymnasium",
+   "Indoor games",
+   "Jogging track",
+   "EV charging",
+   "Clubhouse"
+  ],
+  "description": "Modern 4 BHK villa on the Baner hill at Hillcrest Lane, Baner. Living spaces are arranged around the garden, with bedrooms upstairs and a guest suite at ground level. There is covered parking for two cars. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 1.3
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.8
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.4
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.3
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 4.1
+   }
+  ],
+  "views": 1988,
+  "enquiries": 52,
+  "daysAgo": 38
+ },
+ {
+  "id": "p22",
+  "title": "2 BHK minutes from the IT park",
+  "building": "Bytewood",
+  "builderId": "lodha",
+  "city": "Pune",
+  "locality": "Hinjewadi",
+  "lat": 18.59698,
+  "lng": 73.74137,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 1020,
+  "price": 8900000,
+  "deposit": 0,
+  "maintenance": 4100,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "South-east",
+  "floor": 32,
+  "totalFloors": 37,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a5",
+  "images": [
+   "tower-12.webp",
+   "living-01.webp",
+   "kitchen-10.webp",
+   "bed-02.webp",
+   "dining-06.webp",
+   "bath-06.webp",
+   "bed-06.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Indoor games",
+   "Swimming pool"
+  ],
+  "description": "2 BHK minutes from the IT park at Bytewood, Hinjewadi. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 4.0
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.9
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.4
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.6
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.7
+   }
+  ],
+  "views": 971,
+  "enquiries": 20,
+  "daysAgo": 10
+ },
+ {
+  "id": "p23",
+  "title": "Sunlit 3 BHK near the river",
+  "building": "Quayside",
+  "builderId": "kolte-patil",
+  "city": "Pune",
+  "locality": "Kharadi",
+  "lat": 18.55562,
+  "lng": 73.94402,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1510,
+  "price": 16400000,
+  "deposit": 0,
+  "maintenance": 6000,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 15,
+  "totalFloors": 26,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a5",
+  "images": [
+   "living-11.webp",
+   "living-03.webp",
+   "kitchen-11.webp",
+   "bed-03.webp",
+   "dining-07.webp",
+   "bath-07.webp",
+   "bed-07.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Children's play area",
+   "Swimming pool",
+   "Indoor games",
+   "Concierge"
+  ],
+  "description": "Sunlit 3 BHK near the river at Quayside, Kharadi. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 4.2
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 4.0
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 0.6
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.8
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.0
+   }
+  ],
+  "views": 681,
+  "enquiries": 17,
+  "daysAgo": 7
+ },
+ {
+  "id": "p24",
+  "title": "Airport-side 1 BHK, fully furnished",
+  "building": "Skylark",
+  "builderId": "godrej-properties",
+  "city": "Pune",
+  "locality": "Viman Nagar",
+  "lat": 18.57389,
+  "lng": 73.9156,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 1,
+  "bathrooms": 1,
+  "area": 610,
+  "price": 29000,
+  "deposit": 87000,
+  "maintenance": 4900,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 3,
+  "totalFloors": 27,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a8",
+  "images": [
+   "living-04.webp",
+   "living-05.webp",
+   "kitchen-12.webp",
+   "bed-04.webp",
+   "dining-08.webp",
+   "bath-08.webp",
+   "bed-08.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "EV charging",
+   "Clubhouse"
+  ],
+  "description": "Airport-side 1 BHK, fully furnished at Skylark, Viman Nagar. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.4
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 0.8
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.0
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.9
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.1
+   }
+  ],
+  "views": 682,
+  "enquiries": 14,
+  "daysAgo": 14
+ },
+ {
+  "id": "p25",
+  "title": "Quiet 2 BHK for families",
+  "building": "Peepal Tree Homes",
+  "builderId": "lodha",
+  "city": "Pune",
+  "locality": "Kothrud",
+  "lat": 18.51133,
+  "lng": 73.81039,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 1050,
+  "price": 36000,
+  "deposit": 108000,
+  "maintenance": 8400,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 10,
+  "totalFloors": 11,
+  "ageYears": 6,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a8",
+  "images": [
+   "living-15.webp",
+   "living-07.webp",
+   "kitchen-01.webp",
+   "bed-05.webp",
+   "dining-01.webp",
+   "bath-01.webp",
+   "bed-09.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Clubhouse",
+   "Children's play area",
+   "Terrace deck",
+   "Gymnasium"
+  ],
+  "description": "Quiet 2 BHK for families at Peepal Tree Homes, Kothrud. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 1.4
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.2
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 4.0
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.3
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.8
+   }
+  ],
+  "views": 1165,
+  "enquiries": 22,
+  "daysAgo": 7
+ },
+ {
+  "id": "p26",
+  "title": "Tree-lined 3 BHK off 100 Feet Road",
+  "building": "Jacaranda 12",
+  "builderId": "sobha",
+  "city": "Bengaluru",
+  "locality": "Indiranagar",
+  "lat": 12.98273,
+  "lng": 77.64433,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1820,
+  "price": 42500000,
+  "deposit": 0,
+  "maintenance": 14600,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 3,
+  "totalFloors": 15,
+  "ageYears": 2,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a4",
+  "images": [
+   "living-03.webp",
+   "living-09.webp",
+   "kitchen-02.webp",
+   "bed-06.webp",
+   "dining-02.webp",
+   "bath-02.webp",
+   "bed-10.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Children's play area",
+   "Terrace deck",
+   "Concierge",
+   "Swimming pool",
+   "Indoor games",
+   "EV charging"
+  ],
+  "description": "Tree-lined 3 BHK off 100 Feet Road at Jacaranda 12, Indiranagar. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 4.1
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.2
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.7
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.6
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 2.2
+   }
+  ],
+  "views": 1289,
+  "enquiries": 23,
+  "daysAgo": 10
+ },
+ {
+  "id": "p27",
+  "title": "Lakeside villa in a private enclave",
+  "building": "Lotus Mere",
+  "builderId": "prestige-group",
+  "city": "Bengaluru",
+  "locality": "Whitefield",
+  "lat": 12.97548,
+  "lng": 77.75411,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Villa",
+  "bhk": 4,
+  "bathrooms": 5,
+  "area": 4200,
+  "price": 79500000,
+  "deposit": 0,
+  "maintenance": 16800,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 0,
+  "totalFloors": 2,
+  "ageYears": 3,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a4",
+  "images": [
+   "villa-04.webp",
+   "villa-06.webp",
+   "living-11.webp",
+   "kitchen-03.webp",
+   "bed-07.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-01.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Terrace deck",
+   "Landscaped garden",
+   "EV charging",
+   "Indoor games",
+   "Jogging track",
+   "Clubhouse"
+  ],
+  "description": "Lakeside villa in a private enclave at Lotus Mere, Whitefield. Living spaces are arranged around the garden, with bedrooms upstairs and a guest suite at ground level. There is covered parking for two cars. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.3
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.5
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 1.0
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.8
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.6
+   }
+  ],
+  "views": 1878,
+  "enquiries": 46,
+  "daysAgo": 26
+ },
+ {
+  "id": "p28",
+  "title": "Startup-ready office with meeting pods",
+  "building": "Parallel 12",
+  "builderId": "brigade-group",
+  "city": "Bengaluru",
+  "locality": "Koramangala",
+  "lat": 12.9383,
+  "lng": 77.62695,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Office space",
+  "bhk": 0,
+  "bathrooms": 2,
+  "area": 3400,
+  "price": 475000,
+  "deposit": 1425000,
+  "maintenance": 20400,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 3,
+  "totalFloors": 10,
+  "ageYears": 5,
+  "parking": 1,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a3",
+  "images": [
+   "office-09.webp",
+   "office-06.webp",
+   "office-01.webp",
+   "office-04.webp"
+  ],
+  "amenities": [
+   "Conference room",
+   "Fibre internet",
+   "Fire safety system",
+   "Cafeteria",
+   "Visitor parking",
+   "24x7 security"
+  ],
+  "description": "Startup-ready office with meeting pods at Parallel 12, Koramangala. The floor plate is regular and column-light, with meeting rooms along the core and workstations by the windows. Reception and pantry are in place. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.2
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 1.6
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.8
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.6
+   }
+  ],
+  "views": 1099,
+  "enquiries": 26,
+  "daysAgo": 12
+ },
+ {
+  "id": "p29",
+  "title": "Minimal 2 BHK near Agara Lake",
+  "building": "Slate & Stone",
+  "builderId": "sobha",
+  "city": "Bengaluru",
+  "locality": "HSR Layout",
+  "lat": 12.91638,
+  "lng": 77.64956,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 1180,
+  "price": 62000,
+  "deposit": 186000,
+  "maintenance": 4700,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "South-east",
+  "floor": 18,
+  "totalFloors": 18,
+  "ageYears": 4,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a3",
+  "images": [
+   "living-13.webp",
+   "living-15.webp",
+   "kitchen-05.webp",
+   "bed-09.webp",
+   "dining-05.webp",
+   "bath-05.webp",
+   "bed-03.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "EV charging",
+   "Indoor games",
+   "Children's play area"
+  ],
+  "description": "Minimal 2 BHK near Agara Lake at Slate & Stone, HSR Layout. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 2.6
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.4
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.2
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.7
+   }
+  ],
+  "views": 1118,
+  "enquiries": 25,
+  "daysAgo": 10
+ },
+ {
+  "id": "p30",
+  "title": "4 BHK duplex with skyline views",
+  "building": "Northern Lights",
+  "builderId": "prestige-group",
+  "city": "Bengaluru",
+  "locality": "Hebbal",
+  "lat": 13.03862,
+  "lng": 77.60016,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 4,
+  "bathrooms": 4,
+  "area": 2980,
+  "price": 56500000,
+  "deposit": 0,
+  "maintenance": 11900,
+  "furnishing": "Semi-furnished",
+  "possession": "Under construction",
+  "facing": "North",
+  "floor": 7,
+  "totalFloors": 24,
+  "ageYears": 0,
+  "parking": 2,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a3",
+  "images": [
+   "tower-14.webp",
+   "living-02.webp",
+   "kitchen-06.webp",
+   "bed-10.webp",
+   "dining-06.webp",
+   "bath-06.webp",
+   "bed-04.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Clubhouse",
+   "Gymnasium",
+   "EV charging",
+   "Concierge",
+   "Terrace deck",
+   "Swimming pool"
+  ],
+  "description": "4 BHK duplex with skyline views at Northern Lights, Hebbal. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.6
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 1.5
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.6
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.4
+   }
+  ],
+  "views": 633,
+  "enquiries": 11,
+  "daysAgo": 19
+ },
+ {
+  "id": "p31",
+  "title": "Value 2 BHK on the tech corridor",
+  "building": "Marigold Meadows",
+  "builderId": "brigade-group",
+  "city": "Bengaluru",
+  "locality": "Sarjapur Road",
+  "lat": 12.90826,
+  "lng": 77.69062,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 1090,
+  "price": 9800000,
+  "deposit": 0,
+  "maintenance": 4400,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "South-east",
+  "floor": 26,
+  "totalFloors": 30,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a4",
+  "images": [
+   "tower-06.webp",
+   "living-04.webp",
+   "kitchen-07.webp",
+   "bed-01.webp",
+   "dining-07.webp",
+   "bath-07.webp",
+   "bed-05.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Gymnasium",
+   "Concierge"
+  ],
+  "description": "Value 2 BHK on the tech corridor at Marigold Meadows, Sarjapur Road. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.6
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 4.1
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.9
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.2
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.4
+   }
+  ],
+  "views": 682,
+  "enquiries": 20,
+  "daysAgo": 22
+ },
+ {
+  "id": "p32",
+  "title": "Boutique retail unit on the main road",
+  "building": "Arcadia Corner",
+  "builderId": "sobha",
+  "city": "Bengaluru",
+  "locality": "MG Road",
+  "lat": 12.97983,
+  "lng": 77.61062,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Retail shop",
+  "bhk": 0,
+  "bathrooms": 1,
+  "area": 900,
+  "price": 240000,
+  "deposit": 720000,
+  "maintenance": 7200,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 35,
+  "totalFloors": 38,
+  "ageYears": 6,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a3",
+  "images": [
+   "retail-04.webp",
+   "retail-01.webp",
+   "retail-02.webp",
+   "retail-03.webp"
+  ],
+  "amenities": [
+   "Conference room",
+   "Cafeteria",
+   "Fire safety system",
+   "Lift",
+   "Visitor parking",
+   "Fibre internet"
+  ],
+  "description": "Boutique retail unit on the main road at Arcadia Corner, MG Road. Wide glass frontage at street level, a clear ceiling height of 13 feet and a rear service entrance. Suited to fashion, food or a clinic. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.9
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.3
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 0.9
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.8
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.0
+   }
+  ],
+  "views": 1131,
+  "enquiries": 24,
+  "daysAgo": 40
+ },
+ {
+  "id": "p33",
+  "title": "Independent house with front lawn",
+  "building": "Gulmohar House",
+  "builderId": "dlf",
+  "city": "Delhi",
+  "locality": "Vasant Kunj",
+  "lat": 28.53256,
+  "lng": 77.15488,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Villa",
+  "bhk": 5,
+  "bathrooms": 5,
+  "area": 4800,
+  "price": 158000000,
+  "deposit": 0,
+  "maintenance": 19200,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 0,
+  "totalFloors": 2,
+  "ageYears": 8,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "villa-06.webp",
+   "villa-08.webp",
+   "living-08.webp",
+   "kitchen-09.webp",
+   "bed-03.webp",
+   "dining-01.webp",
+   "bath-01.webp",
+   "bed-07.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Swimming pool",
+   "EV charging",
+   "Children's play area",
+   "Jogging track",
+   "Terrace deck",
+   "Clubhouse"
+  ],
+  "description": "Independent house with front lawn at Gulmohar House, Vasant Kunj. Living spaces are arranged around the garden, with bedrooms upstairs and a guest suite at ground level. There is covered parking for two cars. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 0.7
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.0
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.1
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.2
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.1
+   }
+  ],
+  "views": 1398,
+  "enquiries": 38,
+  "daysAgo": 13
+ },
+ {
+  "id": "p34",
+  "title": "Builder floor with private lift",
+  "building": "Magnolia Floors",
+  "builderId": null,
+  "city": "Delhi",
+  "locality": "Greater Kailash",
+  "lat": 28.5509,
+  "lng": 77.23933,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Builder floor",
+  "bhk": 4,
+  "bathrooms": 4,
+  "area": 2700,
+  "price": 89000000,
+  "deposit": 0,
+  "maintenance": 16200,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "South-east",
+  "floor": 27,
+  "totalFloors": 35,
+  "ageYears": 6,
+  "parking": 2,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "living-09.webp",
+   "living-10.webp",
+   "kitchen-10.webp",
+   "bed-04.webp",
+   "dining-02.webp",
+   "bath-02.webp",
+   "bed-08.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Concierge",
+   "Clubhouse",
+   "Children's play area",
+   "Jogging track",
+   "EV charging",
+   "Terrace deck"
+  ],
+  "description": "Builder floor with private lift at Magnolia Floors, Greater Kailash. A full floor with windows on three sides, a private lift landing and dedicated stilt parking. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 1.9
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.1
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 0.8
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.4
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 4.1
+   }
+  ],
+  "views": 1161,
+  "enquiries": 36,
+  "daysAgo": 10
+ },
+ {
+  "id": "p35",
+  "title": "Park-facing 3 BHK in Dwarka",
+  "building": "Sector Green",
+  "builderId": "dlf",
+  "city": "Delhi",
+  "locality": "Dwarka",
+  "lat": 28.5971,
+  "lng": 77.05004,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 2,
+  "area": 1450,
+  "price": 17500000,
+  "deposit": 0,
+  "maintenance": 5800,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "South-east",
+  "floor": 12,
+  "totalFloors": 33,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "tower-03.webp",
+   "living-12.webp",
+   "kitchen-11.webp",
+   "bed-05.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-09.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Landscaped garden",
+   "Swimming pool",
+   "EV charging",
+   "Clubhouse"
+  ],
+  "description": "Park-facing 3 BHK in Dwarka at Sector Green, Dwarka. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 0.8
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.2
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.7
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.3
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 0.5
+   }
+  ],
+  "views": 1101,
+  "enquiries": 29,
+  "daysAgo": 17
+ },
+ {
+  "id": "p36",
+  "title": "Art-filled 2 BHK near Deer Park",
+  "building": "The Print House",
+  "builderId": "godrej-properties",
+  "city": "Delhi",
+  "locality": "Hauz Khas",
+  "lat": 28.55171,
+  "lng": 77.20142,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Builder floor",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 1150,
+  "price": 95000,
+  "deposit": 285000,
+  "maintenance": 9200,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 5,
+  "totalFloors": 27,
+  "ageYears": 8,
+  "parking": 1,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "living-12.webp",
+   "living-14.webp",
+   "kitchen-12.webp",
+   "bed-06.webp",
+   "dining-04.webp",
+   "bath-04.webp",
+   "bed-10.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Gymnasium",
+   "Jogging track"
+  ],
+  "description": "Art-filled 2 BHK near Deer Park at The Print House, Hauz Khas. A full floor with windows on three sides, a private lift landing and dedicated stilt parking. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.9
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 3.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 0.7
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.5
+   }
+  ],
+  "views": 1632,
+  "enquiries": 31,
+  "daysAgo": 9
+ },
+ {
+  "id": "p37",
+  "title": "Managed office suite, 18 desks",
+  "building": "Colonnade",
+  "builderId": "dlf",
+  "city": "Delhi",
+  "locality": "Connaught Place",
+  "lat": 28.63517,
+  "lng": 77.22187,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Office space",
+  "bhk": 0,
+  "bathrooms": 1,
+  "area": 1400,
+  "price": 310000,
+  "deposit": 930000,
+  "maintenance": 8400,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 13,
+  "totalFloors": 17,
+  "ageYears": 2,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "office-06.webp",
+   "office-04.webp",
+   "office-07.webp",
+   "office-10.webp",
+   "office-02.webp"
+  ],
+  "amenities": [
+   "24x7 security",
+   "Central air conditioning",
+   "Fire safety system",
+   "Conference room",
+   "Visitor parking",
+   "Lift"
+  ],
+  "description": "Managed office suite, 18 desks at Colonnade, Connaught Place. The floor plate is regular and column-light, with meeting rooms along the core and workstations by the windows. Reception and pantry are in place. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.1
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 4.1
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 3.5
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 0.3
+   }
+  ],
+  "views": 1319,
+  "enquiries": 30,
+  "daysAgo": 13
+ },
+ {
+  "id": "p38",
+  "title": "Renovated 3 BHK near Linking Road",
+  "building": "Hazel House",
+  "builderId": "tata-housing",
+  "city": "Mumbai",
+  "locality": "Bandra West",
+  "lat": 19.05584,
+  "lng": 72.83157,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1540,
+  "price": 86500000,
+  "deposit": 0,
+  "maintenance": 12300,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 20,
+  "totalFloors": 36,
+  "ageYears": 7,
+  "parking": 2,
+  "verified": false,
+  "featured": false,
+  "status": "Pending Approval",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "living-02.webp",
+   "living-03.webp",
+   "kitchen-02.webp",
+   "bed-08.webp",
+   "dining-06.webp",
+   "bath-06.webp",
+   "bed-02.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Gymnasium",
+   "EV charging",
+   "Swimming pool",
+   "Concierge",
+   "Jogging track",
+   "Terrace deck"
+  ],
+  "description": "Renovated 3 BHK near Linking Road at Hazel House, Bandra West. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.5
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 0.6
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 1.0
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.8
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 0.7
+   }
+  ],
+  "views": 0,
+  "enquiries": 0,
+  "daysAgo": 3
+ },
+ {
+  "id": "p39",
+  "title": "Residential plot with road access",
+  "building": "Plot 18, Hillside Layout",
+  "builderId": "kolte-patil",
+  "city": "Pune",
+  "locality": "Hinjewadi",
+  "lat": 18.5851,
+  "lng": 73.74061,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Plot",
+  "bhk": 0,
+  "bathrooms": 0,
+  "area": 2400,
+  "price": 7200000,
+  "deposit": 0,
+  "maintenance": 0,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 0,
+  "totalFloors": 0,
+  "ageYears": 0,
+  "parking": 0,
+  "verified": false,
+  "featured": false,
+  "status": "Pending Approval",
+  "rejectionReason": null,
+  "agentId": "a5",
+  "images": [
+   "plot-01.webp",
+   "city-08.webp",
+   "city-09.webp"
+  ],
+  "amenities": [
+   "Water connection",
+   "Power connection",
+   "Road access"
+  ],
+  "description": "Residential plot with road access at Plot 18, Hillside Layout, Hinjewadi. A level, rectangular plot with a compound wall on two sides and water and power connections at the boundary. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.7
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 0.8
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.8
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.0
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 1.1
+   }
+  ],
+  "views": 0,
+  "enquiries": 0,
+  "daysAgo": 4
+ },
+ {
+  "id": "p40",
+  "title": "Serviced 1 BHK in Saket",
+  "building": "Orchid Suites",
+  "builderId": "godrej-properties",
+  "city": "Delhi",
+  "locality": "Saket",
+  "lat": 28.52785,
+  "lng": 77.21667,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 1,
+  "bathrooms": 1,
+  "area": 640,
+  "price": 48000,
+  "deposit": 144000,
+  "maintenance": 3800,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "South-east",
+  "floor": 3,
+  "totalFloors": 11,
+  "ageYears": 6,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Pending Approval",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "bed-03.webp",
+   "living-07.webp",
+   "kitchen-04.webp",
+   "bed-10.webp",
+   "dining-08.webp",
+   "bath-08.webp",
+   "bed-04.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Swimming pool",
+   "Clubhouse"
+  ],
+  "description": "Serviced 1 BHK in Saket at Orchid Suites, Saket. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.1
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 0.9
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.0
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 2.2
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.9
+   }
+  ],
+  "views": 0,
+  "enquiries": 0,
+  "daysAgo": 5
+ },
+ {
+  "id": "p41",
+  "title": "2 BHK with study in Chembur",
+  "building": "Mulberry Mews",
+  "builderId": "lodha",
+  "city": "Mumbai",
+  "locality": "Chembur",
+  "lat": 19.05091,
+  "lng": 72.90326,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 2,
+  "area": 940,
+  "price": 21500000,
+  "deposit": 0,
+  "maintenance": 5600,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "South-east",
+  "floor": 5,
+  "totalFloors": 18,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Draft",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "tower-15.webp",
+   "living-09.webp",
+   "kitchen-05.webp",
+   "bed-01.webp",
+   "dining-01.webp",
+   "bath-01.webp",
+   "bed-05.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Landscaped garden",
+   "Indoor games",
+   "Swimming pool",
+   "Clubhouse",
+   "Concierge",
+   "Gymnasium"
+  ],
+  "description": "2 BHK with study in Chembur at Mulberry Mews, Chembur. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 3.5
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.7
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 0.9
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.3
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.8
+   }
+  ],
+  "views": 0,
+  "enquiries": 0,
+  "daysAgo": 1
+ },
+ {
+  "id": "p42",
+  "title": "Office floor above the station",
+  "building": "Junction House",
+  "builderId": "oberoi-realty",
+  "city": "Mumbai",
+  "locality": "Lower Parel",
+  "lat": 18.99141,
+  "lng": 72.83275,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Office space",
+  "bhk": 0,
+  "bathrooms": 2,
+  "area": 1900,
+  "price": 285000,
+  "deposit": 855000,
+  "maintenance": 15200,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 26,
+  "totalFloors": 28,
+  "ageYears": 2,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Rejected",
+  "rejectionReason": "Photos show another tenant’s branding. Please upload clean images of the floor and resubmit.",
+  "agentId": "a1",
+  "images": [
+   "office-04.webp",
+   "office-09.webp",
+   "office-01.webp",
+   "office-07.webp"
+  ],
+  "amenities": [
+   "24x7 security",
+   "Visitor parking",
+   "Central air conditioning",
+   "Cafeteria",
+   "Power backup",
+   "Lift"
+  ],
+  "description": "Office floor above the station at Junction House, Lower Parel. The floor plate is regular and column-light, with meeting rooms along the core and workstations by the windows. Reception and pantry are in place. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.6
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 0.7
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.7
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.3
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 3.7
+   }
+  ],
+  "views": 0,
+  "enquiries": 0,
+  "daysAgo": 2
+ },
+ {
+  "id": "p43",
+  "title": "3 BHK with sunset balcony",
+  "building": "Driftwood",
+  "builderId": "hiranandani",
+  "city": "Mumbai",
+  "locality": "Juhu",
+  "lat": 19.09992,
+  "lng": 72.83257,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1600,
+  "price": 72000000,
+  "deposit": 0,
+  "maintenance": 6400,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "East",
+  "floor": 2,
+  "totalFloors": 27,
+  "ageYears": 5,
+  "parking": 2,
+  "verified": false,
+  "featured": false,
+  "status": "Sold",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "living-06.webp",
+   "living-13.webp",
+   "kitchen-07.webp",
+   "bed-03.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-07.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Indoor games",
+   "Terrace deck",
+   "Gymnasium",
+   "Children's play area",
+   "Clubhouse",
+   "EV charging"
+  ],
+  "description": "3 BHK with sunset balcony at Driftwood, Juhu. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 1.0
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 2.4
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 0.6
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 0.4
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.0
+   }
+  ],
+  "views": 865,
+  "enquiries": 30,
+  "daysAgo": 3
+ },
+ {
+  "id": "p44",
+  "title": "Furnished 1 BHK near the promenade",
+  "building": "Pebble",
+  "builderId": "rustomjee",
+  "city": "Mumbai",
+  "locality": "Worli",
+  "lat": 19.00876,
+  "lng": 72.82546,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 1,
+  "bathrooms": 1,
+  "area": 580,
+  "price": 72000,
+  "deposit": 216000,
+  "maintenance": 2300,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 18,
+  "totalFloors": 22,
+  "ageYears": 7,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Rented",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "bed-07.webp",
+   "living-15.webp",
+   "kitchen-08.webp",
+   "bed-04.webp",
+   "dining-04.webp",
+   "bath-04.webp",
+   "bed-08.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Concierge",
+   "Swimming pool",
+   "Clubhouse",
+   "Gymnasium"
+  ],
+  "description": "Furnished 1 BHK near the promenade at Pebble, Worli. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.3
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.3
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.5
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.6
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.8
+   }
+  ],
+  "views": 1023,
+  "enquiries": 16,
+  "daysAgo": 4
+ },
+ {
+  "id": "p45",
+  "title": "Older 2 BHK awaiting repairs",
+  "building": "Teakwood",
+  "builderId": "godrej-properties",
+  "city": "Mumbai",
+  "locality": "Andheri West",
+  "lat": 19.12568,
+  "lng": 72.83515,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 2,
+  "bathrooms": 1,
+  "area": 780,
+  "price": 55000,
+  "deposit": 165000,
+  "maintenance": 6200,
+  "furnishing": "Unfurnished",
+  "possession": "Ready to move",
+  "facing": "North",
+  "floor": 28,
+  "totalFloors": 37,
+  "ageYears": 5,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Inactive",
+  "rejectionReason": null,
+  "agentId": "a1",
+  "images": [
+   "tower-16.webp",
+   "living-02.webp",
+   "kitchen-09.webp",
+   "bed-05.webp",
+   "dining-05.webp",
+   "bath-05.webp",
+   "bed-09.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Gymnasium",
+   "EV charging",
+   "Jogging track",
+   "Landscaped garden"
+  ],
+  "description": "Older 2 BHK awaiting repairs at Teakwood, Andheri West. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 2.5
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 3.8
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 2.4
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.3
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.0
+   }
+  ],
+  "views": 1457,
+  "enquiries": 48,
+  "daysAgo": 5
+ },
+ {
+  "id": "p46",
+  "title": "Golf-view 4 BHK with staff room",
+  "building": "Fairway House",
+  "builderId": "dlf",
+  "city": "Gurugram",
+  "locality": "Golf Course Road",
+  "lat": 28.45028,
+  "lng": 77.10075,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 4,
+  "bathrooms": 5,
+  "area": 3400,
+  "price": 128000000,
+  "deposit": 0,
+  "maintenance": 13600,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 9,
+  "totalFloors": 36,
+  "ageYears": 8,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "tower-08.webp",
+   "living-04.webp",
+   "kitchen-10.webp",
+   "bed-06.webp",
+   "dining-06.webp",
+   "bath-06.webp",
+   "bed-10.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Terrace deck",
+   "Concierge",
+   "Indoor games",
+   "Children's play area",
+   "Clubhouse",
+   "Jogging track"
+  ],
+  "description": "Golf-view 4 BHK with staff room at Fairway House, Golf Course Road. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.0
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 2.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.2
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 1.5
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.8
+   }
+  ],
+  "views": 2295,
+  "enquiries": 45,
+  "daysAgo": 20
+ },
+ {
+  "id": "p47",
+  "title": "Low-density 3 BHK near the clubhouse",
+  "building": "Cedar Walk",
+  "builderId": "sobha",
+  "city": "Gurugram",
+  "locality": "Dwarka Expressway",
+  "lat": 28.51227,
+  "lng": 76.9896,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1780,
+  "price": 27500000,
+  "deposit": 0,
+  "maintenance": 7100,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "East",
+  "floor": 5,
+  "totalFloors": 26,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "tower-10.webp",
+   "living-06.webp",
+   "kitchen-11.webp",
+   "bed-07.webp",
+   "dining-07.webp",
+   "bath-07.webp",
+   "bed-01.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Jogging track",
+   "Indoor games",
+   "Concierge",
+   "Children's play area",
+   "Gymnasium",
+   "Terrace deck"
+  ],
+  "description": "Low-density 3 BHK near the clubhouse at Cedar Walk, Dwarka Expressway. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.5
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.1
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 0.4
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 1.0
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.0
+   }
+  ],
+  "views": 1943,
+  "enquiries": 47,
+  "daysAgo": 12
+ },
+ {
+  "id": "p48",
+  "title": "Furnished 3 BHK for corporate families",
+  "building": "Elm Court",
+  "builderId": "m3m",
+  "city": "Gurugram",
+  "locality": "Sector 65",
+  "lat": 28.40912,
+  "lng": 77.06714,
+  "purpose": "Rent",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1950,
+  "price": 135000,
+  "deposit": 405000,
+  "maintenance": 11700,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 22,
+  "totalFloors": 36,
+  "ageYears": 8,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "living-02.webp",
+   "living-08.webp",
+   "kitchen-12.webp",
+   "bed-08.webp",
+   "dining-08.webp",
+   "bath-08.webp",
+   "bed-02.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Landscaped garden",
+   "Swimming pool",
+   "Children's play area",
+   "Indoor games"
+  ],
+  "description": "Furnished 3 BHK for corporate families at Elm Court, Sector 65. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.7
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.0
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 0.5
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 1.5
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.7
+   }
+  ],
+  "views": 1111,
+  "enquiries": 37,
+  "daysAgo": 15
+ },
+ {
+  "id": "p49",
+  "title": "Grade A office near the metro",
+  "building": "Axis Yard",
+  "builderId": "dlf",
+  "city": "Gurugram",
+  "locality": "Golf Course Road",
+  "lat": 28.44006,
+  "lng": 77.10336,
+  "purpose": "Rent",
+  "category": "Commercial",
+  "type": "Office space",
+  "bhk": 0,
+  "bathrooms": 3,
+  "area": 4200,
+  "price": 680000,
+  "deposit": 2040000,
+  "maintenance": 16800,
+  "furnishing": "Fully furnished",
+  "possession": "Ready to move",
+  "facing": "North-east",
+  "floor": 25,
+  "totalFloors": 28,
+  "ageYears": 6,
+  "parking": 1,
+  "verified": false,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "office-03.webp",
+   "office-05.webp",
+   "office-08.webp",
+   "office-11.webp"
+  ],
+  "amenities": [
+   "Fire safety system",
+   "Visitor parking",
+   "Central air conditioning",
+   "Cafeteria",
+   "Power backup",
+   "Conference room"
+  ],
+  "description": "Grade A office near the metro at Axis Yard, Golf Course Road. The floor plate is regular and column-light, with meeting rooms along the core and workstations by the windows. Reception and pantry are in place. Rent includes one parking bay; utilities are billed at actuals.",
+  "nearby": [
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 4.0
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.3
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 1.9
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.0
+   },
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 3.7
+   }
+  ],
+  "views": 282,
+  "enquiries": 5,
+  "daysAgo": 32
+ },
+ {
+  "id": "p50",
+  "title": "Riverside 3 BHK in a sports township",
+  "building": "Fieldside",
+  "builderId": "godrej-properties",
+  "city": "Noida",
+  "locality": "Sector 150",
+  "lat": 28.43676,
+  "lng": 77.48171,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 3,
+  "bathrooms": 3,
+  "area": 1650,
+  "price": 21000000,
+  "deposit": 0,
+  "maintenance": 6600,
+  "furnishing": "Unfurnished",
+  "possession": "Under construction",
+  "facing": "North",
+  "floor": 35,
+  "totalFloors": 36,
+  "ageYears": 0,
+  "parking": 1,
+  "verified": true,
+  "featured": false,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "tower-13.webp",
+   "living-12.webp",
+   "kitchen-02.webp",
+   "bed-10.webp",
+   "dining-02.webp",
+   "bath-02.webp",
+   "bed-04.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Landscaped garden",
+   "Indoor games",
+   "Children's play area",
+   "Concierge",
+   "Clubhouse",
+   "Jogging track"
+  ],
+  "description": "Riverside 3 BHK in a sports township at Fieldside, Sector 150. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 0.8
+   },
+   {
+    "name": "Multi-speciality hospital",
+    "kind": "hospital",
+    "km": 2.9
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 2.1
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 0.6
+   },
+   {
+    "name": "Supermarket",
+    "kind": "shopping",
+    "km": 3.9
+   }
+  ],
+  "views": 1253,
+  "enquiries": 21,
+  "daysAgo": 18
+ },
+ {
+  "id": "p51",
+  "title": "High-floor 4 BHK by the expressway",
+  "building": "Skyline Terrace",
+  "builderId": "tata-housing",
+  "city": "Noida",
+  "locality": "Sector 94",
+  "lat": 28.55063,
+  "lng": 77.32753,
+  "purpose": "Buy",
+  "category": "Residential",
+  "type": "Apartment",
+  "bhk": 4,
+  "bathrooms": 4,
+  "area": 2650,
+  "price": 58500000,
+  "deposit": 0,
+  "maintenance": 10600,
+  "furnishing": "Semi-furnished",
+  "possession": "Ready to move",
+  "facing": "West",
+  "floor": 7,
+  "totalFloors": 17,
+  "ageYears": 5,
+  "parking": 2,
+  "verified": true,
+  "featured": true,
+  "status": "Published",
+  "rejectionReason": null,
+  "agentId": "a2",
+  "images": [
+   "tower-14.webp",
+   "living-14.webp",
+   "kitchen-03.webp",
+   "bed-01.webp",
+   "dining-03.webp",
+   "bath-03.webp",
+   "bed-05.webp"
+  ],
+  "amenities": [
+   "Lift",
+   "Power backup",
+   "24x7 security",
+   "Covered parking",
+   "Water storage",
+   "Children's play area",
+   "Indoor games",
+   "Terrace deck",
+   "Landscaped garden",
+   "EV charging",
+   "Swimming pool"
+  ],
+  "description": "High-floor 4 BHK by the expressway at Skyline Terrace, Sector 94. The living room opens on to the balcony, so daylight reaches the dining area through most of the day. Bedrooms sit away from the main road and have built-in wardrobes. Loan-ready title documents are available to review at the site visit.",
+  "nearby": [
+   {
+    "name": "Shopping mall",
+    "kind": "shopping",
+    "km": 4.2
+   },
+   {
+    "name": "Public park",
+    "kind": "park",
+    "km": 0.4
+   },
+   {
+    "name": "Metro or railway station",
+    "kind": "transit",
+    "km": 2.1
+   },
+   {
+    "name": "International school",
+    "kind": "school",
+    "km": 3.2
+   },
+   {
+    "name": "Bus depot",
+    "kind": "transit",
+    "km": 1.8
+   }
+  ],
+  "views": 1416,
+  "enquiries": 48,
+  "daysAgo": 15
+ }
+]

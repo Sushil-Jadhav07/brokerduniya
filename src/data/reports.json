@@ -1,0 +1,27 @@
+[
+ {
+  "id": "rp1",
+  "propertyId": "p11",
+  "reason": "Incorrect price or details",
+  "details": "The carpet area looks smaller than listed.",
+  "status": "Open",
+  "minsAgo": 300
+ },
+ {
+  "id": "rp2",
+  "propertyId": "p25",
+  "reason": "Misleading photos",
+  "details": "The balcony in the photo is from another flat.",
+  "status": "Open",
+  "minsAgo": 1500
+ },
+ {
+  "id": "rp3",
+  "propertyId": "p19",
+  "reason": "Already sold or rented",
+  "details": "I was told it is gone.",
+  "status": "Resolved",
+  "resolution": "Broker confirmed it is still available.",
+  "minsAgo": 9000
+ }
+]

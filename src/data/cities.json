@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Mumbai",
+  "region": "mumbai",
+  "image": "city-01.webp"
+ },
+ {
+  "name": "Navi Mumbai",
+  "region": "mumbai",
+  "image": "city-03.webp"
+ },
+ {
+  "name": "Thane",
+  "region": "mumbai",
+  "image": "tower-19.webp"
+ },
+ {
+  "name": "Pune",
+  "region": "pune",
+  "image": "city-08.webp"
+ },
+ {
+  "name": "Bengaluru",
+  "region": "bengaluru",
+  "image": "city-04.webp"
+ },
+ {
+  "name": "Gurugram",
+  "region": "delhi",
+  "image": "tower-08.webp"
+ },
+ {
+  "name": "Noida",
+  "region": "delhi",
+  "image": "tower-10.webp"
+ },
+ {
+  "name": "Delhi",
+  "region": "delhi",
+  "image": "city-06.webp"
+ }
+]

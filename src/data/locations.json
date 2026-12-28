@@ -1,0 +1,380 @@
+[
+ {
+  "id": "mumbai-bandra-west",
+  "city": "Mumbai",
+  "name": "Bandra West",
+  "lat": 19.06,
+  "lng": 72.83,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-andheri-west",
+  "city": "Mumbai",
+  "name": "Andheri West",
+  "lat": 19.13,
+  "lng": 72.834,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-powai",
+  "city": "Mumbai",
+  "name": "Powai",
+  "lat": 19.118,
+  "lng": 72.906,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-worli",
+  "city": "Mumbai",
+  "name": "Worli",
+  "lat": 19.012,
+  "lng": 72.822,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-lower-parel",
+  "city": "Mumbai",
+  "name": "Lower Parel",
+  "lat": 18.997,
+  "lng": 72.83,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-juhu",
+  "city": "Mumbai",
+  "name": "Juhu",
+  "lat": 19.104,
+  "lng": 72.831,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-goregaon-east",
+  "city": "Mumbai",
+  "name": "Goregaon East",
+  "lat": 19.164,
+  "lng": 72.862,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-borivali-west",
+  "city": "Mumbai",
+  "name": "Borivali West",
+  "lat": 19.232,
+  "lng": 72.842,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-chembur",
+  "city": "Mumbai",
+  "name": "Chembur",
+  "lat": 19.055,
+  "lng": 72.9,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-bandra-kurla-complex",
+  "city": "Mumbai",
+  "name": "Bandra Kurla Complex",
+  "lat": 19.066,
+  "lng": 72.866,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "mumbai-malad-west",
+  "city": "Mumbai",
+  "name": "Malad West",
+  "lat": 19.186,
+  "lng": 72.84,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "navi-mumbai-vashi",
+  "city": "Navi Mumbai",
+  "name": "Vashi",
+  "lat": 19.077,
+  "lng": 73.002,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "navi-mumbai-nerul",
+  "city": "Navi Mumbai",
+  "name": "Nerul",
+  "lat": 19.033,
+  "lng": 73.02,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "navi-mumbai-kharghar",
+  "city": "Navi Mumbai",
+  "name": "Kharghar",
+  "lat": 19.04,
+  "lng": 73.068,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "navi-mumbai-belapur",
+  "city": "Navi Mumbai",
+  "name": "Belapur",
+  "lat": 19.016,
+  "lng": 73.04,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "thane-ghodbunder-road",
+  "city": "Thane",
+  "name": "Ghodbunder Road",
+  "lat": 19.262,
+  "lng": 72.968,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "thane-majiwada",
+  "city": "Thane",
+  "name": "Majiwada",
+  "lat": 19.217,
+  "lng": 72.983,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "thane-kolshet-road",
+  "city": "Thane",
+  "name": "Kolshet Road",
+  "lat": 19.243,
+  "lng": 72.996,
+  "region": "mumbai",
+  "active": true
+ },
+ {
+  "id": "pune-koregaon-park",
+  "city": "Pune",
+  "name": "Koregaon Park",
+  "lat": 18.536,
+  "lng": 73.894,
+  "region": "pune",
+  "active": true
+ },
+ {
+  "id": "pune-baner",
+  "city": "Pune",
+  "name": "Baner",
+  "lat": 18.559,
+  "lng": 73.787,
+  "region": "pune",
+  "active": true
+ },
+ {
+  "id": "pune-hinjewadi",
+  "city": "Pune",
+  "name": "Hinjewadi",
+  "lat": 18.591,
+  "lng": 73.738,
+  "region": "pune",
+  "active": true
+ },
+ {
+  "id": "pune-kharadi",
+  "city": "Pune",
+  "name": "Kharadi",
+  "lat": 18.551,
+  "lng": 73.941,
+  "region": "pune",
+  "active": true
+ },
+ {
+  "id": "pune-viman-nagar",
+  "city": "Pune",
+  "name": "Viman Nagar",
+  "lat": 18.568,
+  "lng": 73.914,
+  "region": "pune",
+  "active": true
+ },
+ {
+  "id": "pune-kothrud",
+  "city": "Pune",
+  "name": "Kothrud",
+  "lat": 18.507,
+  "lng": 73.808,
+  "region": "pune",
+  "active": true
+ },
+ {
+  "id": "bengaluru-indiranagar",
+  "city": "Bengaluru",
+  "name": "Indiranagar",
+  "lat": 12.978,
+  "lng": 77.641,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "bengaluru-whitefield",
+  "city": "Bengaluru",
+  "name": "Whitefield",
+  "lat": 12.97,
+  "lng": 77.75,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "bengaluru-koramangala",
+  "city": "Bengaluru",
+  "name": "Koramangala",
+  "lat": 12.935,
+  "lng": 77.624,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "bengaluru-hsr-layout",
+  "city": "Bengaluru",
+  "name": "HSR Layout",
+  "lat": 12.912,
+  "lng": 77.645,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "bengaluru-hebbal",
+  "city": "Bengaluru",
+  "name": "Hebbal",
+  "lat": 13.036,
+  "lng": 77.597,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "bengaluru-sarjapur-road",
+  "city": "Bengaluru",
+  "name": "Sarjapur Road",
+  "lat": 12.905,
+  "lng": 77.69,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "bengaluru-mg-road",
+  "city": "Bengaluru",
+  "name": "MG Road",
+  "lat": 12.975,
+  "lng": 77.606,
+  "region": "bengaluru",
+  "active": true
+ },
+ {
+  "id": "gurugram-golf-course-road",
+  "city": "Gurugram",
+  "name": "Golf Course Road",
+  "lat": 28.447,
+  "lng": 77.1,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "gurugram-dwarka-expressway",
+  "city": "Gurugram",
+  "name": "Dwarka Expressway",
+  "lat": 28.51,
+  "lng": 76.985,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "gurugram-sector-65",
+  "city": "Gurugram",
+  "name": "Sector 65",
+  "lat": 28.405,
+  "lng": 77.066,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "noida-sector-150",
+  "city": "Noida",
+  "name": "Sector 150",
+  "lat": 28.432,
+  "lng": 77.48,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "noida-sector-94",
+  "city": "Noida",
+  "name": "Sector 94",
+  "lat": 28.545,
+  "lng": 77.327,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "delhi-vasant-kunj",
+  "city": "Delhi",
+  "name": "Vasant Kunj",
+  "lat": 28.529,
+  "lng": 77.152,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "delhi-dwarka",
+  "city": "Delhi",
+  "name": "Dwarka",
+  "lat": 28.592,
+  "lng": 77.046,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "delhi-saket",
+  "city": "Delhi",
+  "name": "Saket",
+  "lat": 28.524,
+  "lng": 77.213,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "delhi-greater-kailash",
+  "city": "Delhi",
+  "name": "Greater Kailash",
+  "lat": 28.548,
+  "lng": 77.238,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "delhi-connaught-place",
+  "city": "Delhi",
+  "name": "Connaught Place",
+  "lat": 28.631,
+  "lng": 77.219,
+  "region": "delhi",
+  "active": true
+ },
+ {
+  "id": "delhi-hauz-khas",
+  "city": "Delhi",
+  "name": "Hauz Khas",
+  "lat": 28.549,
+  "lng": 77.2,
+  "region": "delhi",
+  "active": true
+ }
+]
