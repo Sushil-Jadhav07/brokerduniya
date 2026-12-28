@@ -62,10 +62,10 @@ export default function HomePage() {
   }, { scope: hero });
   return (
     <>
-      <section ref={hero} className="mx-auto max-w-[1300px] p-2 md:p-3">
-        <div className="relative overflow-hidden rounded-[28px] bg-night text-white lg:h-[calc(100dvh-60px)] lg:max-h-[820px] lg:min-h-[620px]">
-          <div data-hero-drift className="absolute inset-0"><div data-hero-img className="size-full"><Photo src="hero.webp" alt="Low timber and concrete house with lit windows under a grey sky" priority sizes="(min-width:1300px) 1300px, 100vw" className="size-full bg-night" /></div></div>
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(23,18,60,0.55)_0%,rgba(23,18,60,0.12)_30%,rgba(23,18,60,0.2)_48%,rgba(23,18,60,0.74)_72%,rgba(23,18,60,0.93)_100%)]" />
+      <section ref={hero} className="mx-auto max-w-full p-2 md:p-3">
+        <div className="relative overflow-hidden rounded-[28px] bg-night text-white lg:h-[calc(100dvh-60px)] lg:max-h-[860px] lg:min-h-[620px]">
+          <div data-hero-drift className="absolute inset-0"><div data-hero-img className="size-full"><Photo src="hero.webp" alt="Low timber and concrete house with lit windows under a grey sky" priority sizes="100vw" className="size-full bg-night" /></div></div>
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,11,22,0.42)_0%,rgba(12,11,22,0)_26%,rgba(12,11,22,0)_46%,rgba(12,11,22,0.45)_74%,rgba(12,11,22,0.78)_100%)]" />
           <div className="relative flex min-h-[560px] flex-col justify-end gap-5 px-5 pb-8 pt-28 md:px-8 lg:absolute lg:inset-0 lg:grid lg:min-h-0 lg:grid-cols-[minmax(0,1fr)_minmax(0,60%)] lg:items-end lg:gap-8 lg:p-0">
             <SplitHeading as="h1" delay={0.25} className="max-w-[12ch] text-[42px] font-semibold leading-[1.05] tracking-[-0.045em] md:text-[60px] lg:pb-9 lg:pl-9 lg:text-[clamp(42px,4.5vw,62px)]">{db.content.heroTitle}</SplitHeading>
             <p data-hero-in className="max-w-[42ch] text-white/85 lg:mb-[188px] lg:justify-self-end lg:pr-9 lg:text-[15px]">{db.content.heroText}</p>
@@ -87,13 +87,13 @@ export default function HomePage() {
 
       {recs.length > 0 && <Section title={seen.length ? "Recommended for you" : `Popular in ${loc.city}`} body={seen.length ? "Based on the homes you viewed and saved." : undefined}><Reveal className={carousel}>{recs.map((p) => <PropertyCard key={p.id} p={p} />)}</Reveal></Section>}
 
-      <section className="wrap-page pt-20 md:pt-28"><div className="relative overflow-hidden rounded-[32px]"><Parallax amount={16} className="absolute inset-0"><Photo src="hero-dusk.webp" alt="" className="size-full" sizes="1300px" /></Parallax><div className="absolute inset-0 bg-gradient-to-r from-night/95 via-night/65 to-transparent" /><Reveal className="relative max-w-lg p-7 text-white md:px-12 md:py-20"><h2 className="text-[30px] font-extrabold tracking-[-0.03em] md:text-[44px]">Own a property? We'll find the buyer.</h2><p className="mt-3 text-white/85">Share the basics and your price. Our team takes it from there.</p><Button asChild variant="sun" size="lg" className="mt-6"><Link to="/sell">Sell or rent out</Link></Button></Reveal></div></section>
+      <section className="wrap-page pt-20 md:pt-28"><div className="relative overflow-hidden rounded-[32px]"><Parallax amount={16} className="absolute inset-0"><Photo src="hero-dusk.webp" alt="" className="size-full" sizes="1400px" /></Parallax><div className="absolute inset-0 bg-gradient-to-r from-[#0c0b16]/80 via-[#0c0b16]/40 to-transparent" /><Reveal className="relative max-w-lg p-7 text-white md:px-12 md:py-20"><h2 className="text-[30px] font-extrabold tracking-[-0.03em] md:text-[44px]">Own a property? We'll find the buyer.</h2><p className="mt-3 text-white/85">Share the basics and your price. Our team takes it from there.</p><Button asChild variant="sun" size="lg" className="mt-6"><Link to="/sell">Sell or rent out</Link></Button></Reveal></div></section>
 
       {recent.length > 0 && <Section title="Recently viewed"><Reveal className={carousel}>{recent.map((p) => <PropertyCard key={p.id} p={p} />)}</Reveal></Section>}
 
       {db.settings.showBuilders && builders.length > 0 && <>
         <Section title="Search by builder" body="Pick a builder to see their homes and projects." href="/builders" link="See all builders"><Reveal className="grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">{builders.slice(0, 8).map((b) => <BuilderTile key={b.builder.id} item={b} />)}</Reveal></Section>
-        <div className="wrap-page"><Marquee className="mt-6 [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">{builders.map((b) => <Link key={b.builder.id} to={`/builders/${b.builder.id}`} className="whitespace-nowrap rounded-full border bg-card px-6 py-3 text-lg font-bold tracking-tight text-primary transition-colors hover:border-primary hover:bg-primary hover:text-white">{b.builder.name}</Link>)}</Marquee></div>
+        <div className="wrap-page"><Marquee className="mt-6 [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">{builders.map((b) => <Link key={b.builder.id} to={`/builders/${b.builder.id}`} className="flex items-center gap-3 whitespace-nowrap rounded-full border bg-card py-2 pl-2 pr-6 text-lg font-bold tracking-tight text-primary transition-colors hover:border-primary hover:bg-primary hover:text-white"><Photo src={b.builder.image} alt="" className="size-11 rounded-full" sizes="44px" />{b.builder.name}</Link>)}</Marquee></div>
       </>}
     </>
   );

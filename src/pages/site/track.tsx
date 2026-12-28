@@ -11,7 +11,7 @@ export default function TrackPage() {
   /* An enquiry opens for the person who sent it, or for anyone who knows the reference and the last four digits. */
   const looked = db.enquiries.find((e) => e.ref === ref && (e.customerId === userId || (last.length === 4 && e.mobile.endsWith(last)))), rest = mine.filter((e) => e !== looked);
   return (
-    <div className="wrap-page max-w-[980px]! pt-10"><PageHeader title="Track your enquiry" body="Enter the reference number we gave you, or see everything you've sent from this browser." />
+    <div className="wrap-page pt-10"><PageHeader title="Track your enquiry" body="Enter the reference number we gave you, or see everything you've sent from this browser." />
       <div className="mb-8 rounded-3xl border bg-card p-5 shadow-card md:p-6"><TrackLookup /></div>
       {looked && <EnquiryTracker key={looked.id} e={looked} open />}
       {rest.length > 0 && <><h2 className="mb-4 mt-9 text-lg font-bold">{looked ? "Your other enquiries" : "Your enquiries"}</h2><div className="space-y-4">{rest.map((e) => <EnquiryTracker key={e.id} e={e} />)}</div></>}

@@ -17,7 +17,7 @@ import properties from "./properties.json";
 import reports from "./reports.json";
 import transactions from "./transactions.json";
 
-export const DB_VERSION = 10;
+export const DB_VERSION = 11;
 
 /** Dates in the JSON are relative ("3 days ago") so the demo always looks current. */
 export function createSeed(now = Date.now()): DB {

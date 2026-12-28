@@ -15,7 +15,7 @@ export default function ProjectsPage() {
     <div className="wrap-page pt-8">
       <PageHeader title="New residential projects" body="Compare unit sizes, starting prices and handover dates, then send one enquiry." />
       <div className="mb-6 flex flex-wrap gap-2"><Chip on={!city} onClick={() => setCity("")}>All cities</Chip>{db.cities.map((c) => <Chip key={c.name} on={city === c.name} onClick={() => setCity(c.name)}>{c.name}</Chip>)}</div>
-      {list.length ? <div className="space-y-5">{list.map((j) => (
+      {list.length ? <div className="grid gap-5">{list.map((j) => (
         <article key={j.id} className="grid overflow-hidden rounded-2xl border bg-card shadow-card md:grid-cols-[42%_1fr]">
           <Link to={`/projects/${j.id}`} tabIndex={-1} aria-hidden><Photo src={j.image} alt="" className="h-60 md:h-full" /></Link>
           <div className="p-5 md:p-7"><div className="flex flex-wrap gap-2"><Badge tone={j.stage === "Newly launched" ? "amber" : "green"}>{j.stage}</Badge></div><h2 className="mt-3 text-2xl font-extrabold"><Link to={`/projects/${j.id}`} className="hover:underline">{j.name}</Link></h2><p className="mt-1 text-sm text-muted-foreground">By {builderOf(db, j.builderId)?.name}, {j.locality}, {j.city}</p>

@@ -18,5 +18,5 @@ export function Splash() {
 /** Wraps every page: the demo role bar, notifications and scroll position. */
 export function RootLayout() {
   useEffect(() => store.onQuota(() => toast.error("This browser's demo storage is full, so the last change won't survive a refresh. Remove some photos or reset the demo.")), []);
-  return <MotionConfig reducedMotion="user"><DemoBar /><Outlet /><ScrollRestoration /><Toaster position="top-center" offset={48} mobileOffset={48} toastOptions={{ style: { fontFamily: "var(--font-sans)", borderRadius: 12 } }} /></MotionConfig>;
+  return <MotionConfig reducedMotion="user"><DemoBar /><Outlet /><ScrollRestoration getKey={(l) => (l.key === "default" ? l.pathname + l.search : l.key)} /><Toaster position="top-center" offset={48} mobileOffset={48} toastOptions={{ style: { fontFamily: "var(--font-sans)", borderRadius: 12 } }} /></MotionConfig>;
 }

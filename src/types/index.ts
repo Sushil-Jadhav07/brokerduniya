@@ -44,7 +44,7 @@ export interface Meeting {
   id: string; enquiryId: string; propertyId: string | null; customerId: string; agentId: string; date: string; time: string;
   mode: "Property visit" | "Office meeting" | "Video call"; place: string; status: MeetingStatus; note: string; createdAt: string;
 }
-export interface Builder { id: string; name: string; active: boolean }
+export interface Builder { id: string; name: string; image: string; active: boolean }
 export interface Plan { id: string; name: string; price: number; listings: number; featured: number; features: string[]; active: boolean; popular?: boolean }
 export interface Transaction { id: string; agentId: string; planId: string; plan: string; amount: number; status: "Paid" | "Failed" | "Refunded"; method: string; createdAt: string }
 export interface Report { id: string; propertyId: string; reason: string; details: string; status: "Open" | "Resolved" | "Dismissed"; resolution?: string; createdAt: string }

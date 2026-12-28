@@ -2,61 +2,73 @@
  {
   "id": "hiranandani",
   "name": "Hiranandani",
+  "image": "tower-01.webp",
   "active": true
  },
  {
   "id": "lodha",
   "name": "Lodha",
+  "image": "tower-02.webp",
   "active": true
  },
  {
   "id": "godrej-properties",
   "name": "Godrej Properties",
+  "image": "tower-09.webp",
   "active": true
  },
  {
   "id": "oberoi-realty",
   "name": "Oberoi Realty",
+  "image": "tower-07.webp",
   "active": true
  },
  {
   "id": "dlf",
   "name": "DLF",
+  "image": "tower-03.webp",
   "active": true
  },
  {
   "id": "sobha",
   "name": "Sobha",
+  "image": "tower-10.webp",
   "active": true
  },
  {
   "id": "prestige-group",
   "name": "Prestige Group",
+  "image": "tower-14.webp",
   "active": true
  },
  {
   "id": "brigade-group",
   "name": "Brigade Group",
+  "image": "tower-06.webp",
   "active": true
  },
  {
   "id": "kolte-patil",
   "name": "Kolte-Patil",
+  "image": "tower-12.webp",
   "active": true
  },
  {
   "id": "rustomjee",
   "name": "Rustomjee",
+  "image": "tower-04.webp",
   "active": true
  },
  {
   "id": "m3m",
   "name": "M3M",
+  "image": "tower-15.webp",
   "active": true
  },
  {
   "id": "tata-housing",
   "name": "Tata Housing",
+  "image": "tower-13.webp",
   "active": true
  }
 ]

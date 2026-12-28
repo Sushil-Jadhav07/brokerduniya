@@ -25,7 +25,7 @@ export function SiteHeader() {
   const logout = () => { authService.logout(path); toast("You're logged out"); navigate("/"); };
   const count = (n: number) => n > 0 && <span className="absolute -right-0.5 top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-sun px-1 text-[10px] font-bold text-night">{n}</span>;
   return (
-    <div className={cn(home ? "relative z-30 mx-auto h-0 max-w-[1300px]" : "contents")}>
+    <div className={cn(home ? "relative z-30 mx-auto h-0 max-w-full" : "contents")}>
       <header className={cn("z-30", over ? "absolute inset-x-2 top-2 text-white md:inset-x-3 md:top-3" : home ? "fixed inset-x-0 top-0 border-b bg-card/95 backdrop-blur" : "sticky top-0 border-b bg-card/95 backdrop-blur")}>
         <motion.div key={String(over)} initial={home ? { opacity: 0, y: over ? 0 : -16 } : false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }} className={cn("flex h-16 items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr]", over ? "px-4 md:px-7" : "wrap-page")}>
           <Logo light={over} />
