@@ -47,7 +47,7 @@ export function Workspace({ role, title, home, groups, children }: { role: "brok
   const db = useDB(), { userId } = useSession(), navigate = useNavigate(), { pathname: path } = useLocation(), [open, setOpen] = useState(false);
   const name = userName(db, userId), photo = role === "broker" ? agentOf(db, userId)?.photo : undefined;
   return (
-    <div className="mx-auto max-w-[1400px] xl:border-x lg:grid lg:grid-cols-[222px_minmax(0,1fr)]">
+    <div className="lg:grid lg:grid-cols-[222px_minmax(0,1fr)]">
       <aside className="sticky top-0 hidden h-dvh flex-col border-r bg-card lg:flex">
         <div className="flex h-14 items-center border-b px-5"><Logo /></div>
         <div className="flex-1 overflow-y-auto p-3"><Nav groups={groups} home={home} /></div>

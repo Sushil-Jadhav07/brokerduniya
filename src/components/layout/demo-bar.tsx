@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router";
+import { useLocation, useNavigate } from "react-router";
 import { ChevronDown, Info, RotateCcw } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
@@ -18,12 +18,12 @@ const ROLES: { role: Role; label: string; note: string }[] = [
 ];
 /** Discreet presenter strip. Kept out of page corners so it never covers a button. */
 export function DemoBar() {
-  const { session, db } = useStore(), navigate = useNavigate();
+  const { session, db } = useStore(), navigate = useNavigate(), { pathname } = useLocation();
   const [confirm, setConfirm] = useState<ConfirmOptions | null>(null);
   const label = ROLES.find((r) => r.role === session.role)!.label;
   return (
     <div className="relative z-40 bg-primary text-[13px] text-white/80">
-      <div className="wrap-page flex h-9 items-center justify-between gap-3">
+      <div className={cn("flex h-9 items-center justify-between gap-3", /^\/(admin|broker)(\/|$)/.test(pathname) ? "px-4 md:px-6" : "wrap-page")}>
         <span className="flex min-w-0 items-center gap-1.5"><Info className="size-3.5 shrink-0" /><span className="truncate"><span className="hidden sm:inline">Demo prototype. Sign-in, verification and payments are simulated.</span><span className="sm:hidden">Simulated demo</span></span></span>
         <Popover>
           <PopoverTrigger className="flex shrink-0 items-center gap-1.5 rounded px-1.5 py-0.5 font-semibold text-white hover:bg-white/10 focus-visible:outline-white" data-testid="role-switcher">Viewing as {label}<ChevronDown className="size-3.5" /></PopoverTrigger>
